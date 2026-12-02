@@ -142,13 +142,18 @@ def agenda_schedule_counts(origin_img):
     return out
 
 
-def find_green_button(origin_img, x1: int, y1: int, x2: int, y2: int):
+def find_green_button(origin_img, x1: int, y1: int, x2: int, y2: int,
+                      min_fill: float = 0.45):
     """Locate the brightest green button inside a region and return its center
     (x, y), or None. Dialog OK / confirm buttons are saturated bright green;
     buttons dimmed behind a dialog overlay fall below the thresholds.
 
     Used where a fixed point would be dangerous - the pending-run dialog puts
     "Delete Data" on the same screen as the button that resumes the career.
+
+    `min_fill` is the share of the component's bounding box that must be green.
+    0.45 suits dialog buttons; Home's CAREER button passes a lower value, see
+    `CAREER_MIN_FILL` in enter.py.
     """
     region = origin_img[y1:y2, x1:x2]
     if region.size == 0:
@@ -168,7 +173,7 @@ def find_green_button(origin_img, x1: int, y1: int, x2: int, y2: int):
         if not (1.5 <= w_c / max(1, h_c) <= 9):
             continue
         # solid fill (allowing for the white label text punched out of it)
-        if area < 0.45 * w_c * h_c:
+        if area < min_fill * w_c * h_c:
             continue
         if best is None or area > best[0]:
             best = (area, int(centroids[i][0]), int(centroids[i][1]))
@@ -178,7 +183,7 @@ def find_green_button(origin_img, x1: int, y1: int, x2: int, y2: int):
 
 
 def describe_green_candidates(origin_img, x1: int, y1: int, x2: int, y2: int,
-                              limit: int = 3) -> str:
+                              limit: int = 3, min_fill: float = 0.45) -> str:
     """Why `find_green_button` found nothing in this region.
 
     The search returns None for two very different reasons and the caller
@@ -216,7 +221,7 @@ def describe_green_candidates(origin_img, x1: int, y1: int, x2: int, y2: int,
                 why.append("h")
             if not (1.5 <= ar <= 9):
                 why.append("ar")
-            if fill < 0.45:
+            if fill < min_fill:
                 why.append("fill")
             parts.append(f"{w_c}x{h_c} area={area} ar={ar:.1f} fill={fill:.2f} "
                          f"rejected_by={'+'.join(why) or 'none'}")

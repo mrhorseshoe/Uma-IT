@@ -28,6 +28,7 @@ OWNED_TITLES = [
     'Borrow Card',
     'Follow Trainer',
     'Notices',
+    'New Scenario',
     'Daily Sale',
     'Daily Carat Pack',
     'Sparks',

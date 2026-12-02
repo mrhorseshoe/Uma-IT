@@ -151,9 +151,31 @@ check("gives up once the step budget is spent", ctx.career.agenda_phase == 'done
 check("  by closing, not by loading a row",
       ctx.ctrl.clicks == [NAME(AGENDA_CLOSE)], str(ctx.ctrl.clicks))
 
+print("\nthe editor after a load click")
+# The first load of a career raises no Overwrite dialog - a fresh career has no
+# schedule to replace - so the list closes straight onto the editor. That is a
+# finished load, not a miss to retry (seen live 1 Dec 2026).
+stub(first_row=1, buttons=())
+ctx = FakeCtx(phase='load_clicked')
+agenda.script_agenda(ctx)
+check("an editor with the list gone is a silent load, and closes",
+      ctx.ctrl.clicks == [NAME(AGENDA_CLOSE)], str(ctx.ctrl.clicks))
+check("  and finishes the flow", ctx.career.agenda_phase == 'done',
+      ctx.career.agenda_phase)
+check("  without loading again", NAME(AGENDA_MY_AGENDAS) not in ctx.ctrl.clicks,
+      str(ctx.ctrl.clicks))
+
+stub(first_row=1)
+ctx = FakeCtx(phase='load_clicked')
+agenda.script_agenda(ctx)
+check("a mistitled list after a load click waits for the dialog",
+      ctx.ctrl.clicks == [] and ctx.career.agenda_phase == 'load_clicked',
+      f"{ctx.ctrl.clicks} {ctx.career.agenda_phase}")
+
+stub(first_row=1, buttons=[(610, 500)])
 ctx = FakeCtx(phase='load_clicked', waits=0)
 agenda.script_agenda(ctx)
-check("waits out the gap before the overwrite dialog", ctx.ctrl.clicks == [],
+check("a screen that reads as neither waits", ctx.ctrl.clicks == [],
       str(ctx.ctrl.clicks))
 ctx = FakeCtx(phase='load_clicked', waits=99)
 agenda.script_agenda(ctx)

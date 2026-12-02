@@ -161,11 +161,17 @@ SCENARIO_TEMPLATE_PATH = "/uma_it/scenario"
 
 # The scenario cards on the Scenario Select carousel. The carousel holds more
 # scenarios than this app can start a run in, so the handler swipes until the
-# one it wants matches rather than counting positions.
+# one it wants matches rather than counting positions. check_handlers.py
+# runs all five against the real Grand Masters card.
 UI_SCENARIO_URA = Template("SCENARIO_URA", SCENARIO_TEMPLATE_PATH)
 UI_SCENARIO_AOHARUHAI = Template("SCENARIO_AOHARUHAI", SCENARIO_TEMPLATE_PATH)
 UI_SCENARIO_TRACKBLAZER = Template("SCENARIO_TRACKBLAZER", SCENARIO_TEMPLATE_PATH)
 UI_SCENARIO_GRANDCONCERT = Template("SCENARIO_GRANDCONCERT", SCENARIO_TEMPLATE_PATH)
+# Added 2 Dec 2026. Cut from the centre trainee's face rather than the spot
+# the others use: sparkles animate over that one and dropped a real frame to
+# 0.898 against the 0.86 threshold. This crop scored 1.000 on every captured
+# Grand Masters frame and at most 0.48 on the other four cards.
+UI_SCENARIO_GRANDMASTERS = Template("SCENARIO_GRANDMASTERS", SCENARIO_TEMPLATE_PATH)
 
 # The repeated label on each borrowable support card, used to find every card
 # on the screen before reading its level and title.

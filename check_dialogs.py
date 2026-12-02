@@ -77,7 +77,7 @@ def route(title, body='', **settings):
 NAME = lambda p: getattr(p, 'desc', p)
 
 print("screens the parent cleared blindly, now named")
-for title in ('Perks', 'Borrow Card', 'Follow Trainer', 'Notices'):
+for title in ('Perks', 'Borrow Card', 'Follow Trainer', 'Notices', 'New Scenario'):
     ctx = route(title)
     check(f"{title!r} makes exactly the fallback's click",
           ctx.ctrl.clicks == [NAME(ESCAPE)], str(ctx.ctrl.clicks))

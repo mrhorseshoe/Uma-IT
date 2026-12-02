@@ -400,6 +400,11 @@ DIALOGS = {
     # seconds before a countdown expired and was cleared only because the
     # fallback exists.
     'Notices':          lambda ctx: _escape(ctx, "Daily reset 'Notices' popup"),
+    # The one-off announcement over Scenario Select the first time it opens
+    # after a scenario is added - Grand Masters, 1 Dec 2026. Its one button is
+    # Close, but the corner click closes it too: tested live on that frame.
+    # Unnamed, it cleared all the same, as a warning and a captured picture.
+    'New Scenario':     lambda ctx: _escape(ctx, "New Scenario announcement - closing"),
     # The shop's offers. Always declined - the bot spends nothing on its own.
     'Daily Sale':       decline_daily_sale,
     'Daily Carat Pack': decline_carat_pack,

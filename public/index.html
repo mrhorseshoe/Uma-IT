@@ -273,6 +273,7 @@ pre#log {
     <div class="field">
       <label for="scenario">Scenario</label>
       <select id="scenario">
+        <option value="5">Grand Masters</option>
         <option value="4">Grand Concert</option>
         <option value="3">Trackblazer</option>
         <option value="1">URA Finale</option>
@@ -449,7 +450,7 @@ pre#log {
 // on 8071 instead of the one serving the page.
 const api = (path, opts) => fetch(path, opts);
 
-const SCENARIOS = { 1: "URA Finale", 2: "Aoharu Cup", 3: "Trackblazer", 4: "Grand Concert" };
+const SCENARIOS = { 1: "URA Finale", 2: "Aoharu Cup", 3: "Trackblazer", 4: "Grand Concert", 5: "Grand Masters" };
 const STATUS = { 1: "Pending", 2: "Running", 3: "Interrupted", 4: "Done", 5: "Failed",
                  6: "Scheduled", 7: "Cancelled" };
 

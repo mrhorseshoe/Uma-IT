@@ -13,3 +13,4 @@ class ScenarioType(Enum):
     AOHARUHAI = 2
     TRACKBLAZER = 3
     GRAND_CONCERT = 4
+    GRAND_MASTERS = 5

@@ -396,7 +396,8 @@ def build_task(task_execute_mode: TaskExecuteMode, task_type: int,
     data = attachment_data or {}
     td = TaskDetail()
 
-    td.scenario = ScenarioType(_int(data.get('scenario'), 0, 0, 4))
+    td.scenario = ScenarioType(_int(data.get('scenario'), 0, 0,
+                                    max(s.value for s in ScenarioType)))
     td.follow_support_card_name = str(data.get('follow_support_card_name') or '')
     td.use_last_parents = bool(data.get('use_last_parents', False))
 

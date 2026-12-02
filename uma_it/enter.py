@@ -30,6 +30,7 @@ from uma_it.asset.template import (
     UI_SCENARIO_AOHARUHAI,
     UI_SCENARIO_TRACKBLAZER,
     UI_SCENARIO_GRANDCONCERT,
+    UI_SCENARIO_GRANDMASTERS,
     REF_CULTIVATE_SUPPORT_CARD_EMPTY,
     REF_BORROW_CARD,
 )
@@ -47,12 +48,23 @@ SCENARIO_TEMPLATES = {
     ScenarioType.AOHARUHAI: UI_SCENARIO_AOHARUHAI,
     ScenarioType.TRACKBLAZER: UI_SCENARIO_TRACKBLAZER,
     ScenarioType.GRAND_CONCERT: UI_SCENARIO_GRANDCONCERT,
+    ScenarioType.GRAND_MASTERS: UI_SCENARIO_GRANDMASTERS,
 }
 
 # Where the CAREER button sits on Home, as a region to search rather than a
 # point to press. Verified against a live Home capture: the search finds a
 # 146x47 blob at (543, 1112), which no shape filter rejects.
 CAREER_REGION = (380, 1020, 715, 1160)
+
+# How much of the CAREER button's bounding box must be green. Lower than the
+# 0.45 dialog buttons use, because the button's art rotates with events and
+# the event art covers more of it: the regular button is 146x47 at 0.49, the
+# event one (chibis and an 'Event' ribbon, from about 25 Nov 2026) 145x38 at
+# 0.37-0.39 in the bot's own frames. At 0.45 every event-art Home fell back to
+# the fixed point - 19 times on 30 Nov - after waiting out three misses.
+# Nothing else in this region comes near 100 px wide, so the shape filters
+# still carry the search.
+CAREER_MIN_FILL = 0.33
 
 # How many consecutive misses to wait out before using the fixed point. A miss
 # is normally the screen mid-transition, and the fallback's value is covering a
@@ -63,6 +75,11 @@ CAREER_MISSES_BEFORE_FALLBACK = 3
 # The carousel holds more scenarios than this app can start a run in, and it
 # opens wherever it was left, so swipe far enough to cycle it from any
 # starting position rather than tying attempts to the number of scenarios.
+# The screen is checked once per swipe, before it, so this is also the number
+# of cards that can be seen - it must stay at least the carousel's length.
+# Five since 1 Dec 2026, checked live: Grand Masters, Grand Concert,
+# Trackblazer, Unity Cup, URA Finale, then back to Grand Masters - it wraps.
+# The game opened it on Grand Masters, the newest, that first time.
 SCENARIO_SWIPES = 6
 
 # How many times to refresh the borrow list looking for the wanted card.
@@ -161,7 +178,7 @@ def script_main_menu(ctx):
 
     try:
         img = ctx.current_screen if ctx.current_screen is not None else ctx.ctrl.get_screen()
-        btn = find_green_button(img, *CAREER_REGION)
+        btn = find_green_button(img, *CAREER_REGION, min_fill=CAREER_MIN_FILL)
         if btn:
             career.career_button_misses = 0
             log.info(f"Home: CAREER found by colour at {btn}")
@@ -173,7 +190,7 @@ def script_main_menu(ctx):
         # so the first few are waited out rather than clicked through. Falling
         # back immediately means a second, redundant tap on Home.
         career.career_button_misses += 1
-        why = describe_green_candidates(img, *CAREER_REGION)
+        why = describe_green_candidates(img, *CAREER_REGION, min_fill=CAREER_MIN_FILL)
         if career.career_button_misses <= CAREER_MISSES_BEFORE_FALLBACK:
             log.info(f"Home: CAREER not green yet "
                      f"(miss {career.career_button_misses}) - waiting [{why}]")

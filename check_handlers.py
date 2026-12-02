@@ -18,6 +18,7 @@ sys.path.insert(0, os.getcwd())
 import numpy as np
 
 import uma_it.enter as enter
+from bot.recog.image_matcher import image_match as _real_image_match
 import uma_it.collect as collect
 from uma_it.parse import find_green_button as _real_find_green_button
 from uma_it.asset.point import (TITLE_TAP,
@@ -83,17 +84,28 @@ print("Home, against real pixels")
 # would otherwise only show up on the game.
 import cv2
 
-_crop = cv2.imread('resource/uma_it/fixture/home_career_region.png')
-check("the fixture loads", _crop is not None)
-if _crop is not None:
-    _found = _real_find_green_button(_crop, 0, 0, _crop.shape[1], _crop.shape[0])
-    check("the CAREER button is found in a real Home frame", _found is not None,
+# Two arts: the regular button, and the event one (chibis and an 'Event'
+# ribbon, from about 25 Nov 2026) that the 0.45 dialog fill limit rejected on
+# every frame - the reason CAREER_MIN_FILL exists.
+for _fix, _art in (('home_career_region', 'regular'),
+                   ('home_career_event_region', 'event')):
+    _crop = cv2.imread(f'resource/uma_it/fixture/{_fix}.png')
+    check(f"the {_art} CAREER fixture loads", _crop is not None)
+    if _crop is None:
+        continue
+    _found = _real_find_green_button(_crop, 0, 0, _crop.shape[1], _crop.shape[0],
+                                     min_fill=enter.CAREER_MIN_FILL)
+    check(f"the {_art} CAREER button is found in a real Home frame", _found is not None,
           str(_found))
     if _found:
         # in full-frame coordinates, for comparison with the fixed point (545, 1085)
         _abs = (enter.CAREER_REGION[0] + _found[0], enter.CAREER_REGION[1] + _found[1])
         check("  and lands on the button, near the fixed point",
-              abs(_abs[0] - 545) < 40 and abs(_abs[1] - 1085) < 40, str(_abs))
+              abs(_abs[0] - 545) < 80 and abs(_abs[1] - 1085) < 40, str(_abs))
+_ev = cv2.imread('resource/uma_it/fixture/home_career_event_region.png')
+if _ev is not None:
+    check("  the event art is the one the dialog fill limit misses",
+          _real_find_green_button(_ev, 0, 0, _ev.shape[1], _ev.shape[0]) is None)
 
 # The two screens the game shows while it is coming up, and a second way of
 # seeing Home. All three are matched against real pixels here, because the only
@@ -259,7 +271,7 @@ finally:
     enter.legacy_slot_empty = real_empty
 
 print("\nHome, with the search stubbed")
-enter.find_green_button = lambda *_a: (543, 1112)
+enter.find_green_button = lambda *_a, **_k: (543, 1112)
 ctx = FakeCtx()
 enter.script_main_menu(ctx)
 check("clicks CAREER where the colour search found it",
@@ -271,7 +283,7 @@ check("  under a name that distinguishes it from the fallback",
 # pressed, so falling back immediately means a second, redundant tap on Home.
 # That is what the parent does, and it is why its logs show a warning two
 # seconds after a successful press.
-enter.find_green_button = lambda *_a: None
+enter.find_green_button = lambda *_a, **_k: None
 enter.describe_green_candidates = lambda *_a, **_k: "mask empty"
 ctx = FakeCtx()
 for i in range(enter.CAREER_MISSES_BEFORE_FALLBACK):
@@ -290,7 +302,7 @@ check("  and resets the counter", ctx.career.career_button_misses == 0,
 
 # A success after a miss must clear the count, or a run of unlucky frames
 # spread across a career would eventually trip the fallback for no reason.
-enter.find_green_button = lambda *_a: (543, 1112)
+enter.find_green_button = lambda *_a, **_k: (543, 1112)
 ctx = FakeCtx(career_state={'career_button_misses': 2})
 enter.script_main_menu(ctx)
 check("a success clears earlier misses", ctx.career.career_button_misses == 0,
@@ -326,6 +338,25 @@ check("swipes the whole carousel before giving up",
 check("  then fails the task rather than starting the wrong scenario",
       [r for _, r in ctx.ended] == [EndTaskReason.SCENARIO_NOT_FOUND], str(ctx.ended))
 check("  having clicked nothing", ctx.ctrl.clicks == [], str(ctx.ctrl.clicks))
+
+# Grand Masters, added 1 Dec 2026, against the real card art - through the
+# real matcher. Its own template must find it and no other scenario's may, or
+# a career starts in the wrong scenario.
+enter.image_match = _real_image_match
+_gm = cv2.imread('resource/uma_it/fixture/scenario_grandmasters_region.png', 0)
+check("the Grand Masters fixture loads", _gm is not None)
+if _gm is not None:
+    _frame = np.zeros((1280, 720), np.uint8)
+    _frame[200:200 + _gm.shape[0], :_gm.shape[1]] = _gm
+    for _st, _tpl in enter.SCENARIO_TEMPLATES.items():
+        if _st is ScenarioType.GRAND_MASTERS:
+            check("  GRAND_MASTERS matches its own card",
+                  _real_image_match(_frame, _tpl).find_match)
+        else:
+            check(f"  {_st.name} does not match the Grand Masters card",
+                  not _real_image_match(_frame, _tpl).find_match)
+check("there are enough swipes to see all five cards", enter.SCENARIO_SWIPES >= 5,
+      str(enter.SCENARIO_SWIPES))
 
 ctx = FakeCtx(scenario=ScenarioType.UNKNOWN.value)
 enter.script_scenario_select(ctx)

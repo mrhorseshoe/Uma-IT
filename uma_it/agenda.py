@@ -134,28 +134,40 @@ def script_agenda(ctx) -> None:
         return
 
     if phase == 'load_clicked':
-        # The overwrite dialog was asked for but has not drawn; this frame is
-        # the gap. Sit still - clicking here throws the flow back to the start
-        # dialog and costs a second trip through it.
+        # The editor after a Load List click, with the list gone, means the
+        # load went through without asking. The game only raises Overwrite
+        # when there is a schedule to replace, and a fresh career has none:
+        # its goal races do not count - My Agendas reads "Currently Scheduled
+        # Races: 0" over a start dialog showing 8. So the first load of every
+        # career is silent, and only a second one is asked about.
         #
-        # This is also where the known first-click stumble shows up: the first
-        # Load List click of a run reliably fails to raise the dialog, the wait
-        # budget runs out, the list is reopened and the second click works,
-        # costing about ten seconds. Three explanations - transient flicker,
-        # swipe-versus-tap, and the list entering then backing out - were each
-        # disproved by measurement, so the cause is genuinely unknown and a
-        # guess here would be the fourth.
+        # Seen live on 1 Dec 2026, on Grand Concert and Grand Masters both:
+        # the first tap had the editor showing all 47 races within 0.6 s, no
+        # dialog; a second tap raised "Overwrite the current schedule?". Until
+        # then this branch waited for that dialog, called the load a miss and
+        # loaded again - every career, about ten seconds and a warning each.
+        # Three explanations had been tried and disproved; none questioned
+        # whether the first load had worked.
         #
-        # One possibility has since been closed off. The title on these frames
-        # reads 'Agenda', but the two screens are 0.75 similar, so the list
-        # might never have closed and only the title been misread. Counting the
-        # Load List buttons separates them, and it is 0 on every occurrence:
-        # the list really does close. Whatever remains is about the game's
-        # response, not the bot's perception.
+        # Counting the Load List buttons tells the editor from the list, whose
+        # titles are 0.75 similar. The start dialog's race counts, logged just
+        # before the career starts, remain the check on what actually loaded.
         try:
             n = len(agenda_load_buttons(ctx.ctrl.get_screen()))
         except Exception:
             n = -1
+        if n == 0:
+            log.info("Agenda loaded with no overwrite prompt (nothing to replace) "
+                     "- closing the editor")
+            _set_phase(ctx, 'done')
+            ctx.ctrl.click_by_point(AGENDA_CLOSE)
+            time.sleep(1)
+            return
+        if n >= 2:
+            # the list is still up and only the title was misread
+            script_my_agendas(ctx)
+            return
+        # A screen that cannot be read either way: sit it out, then start over.
         if _wait(ctx):
             log.info(f"Agenda editor while a load is in flight - waiting for the "
                      f"overwrite dialog (load buttons visible: {n})")

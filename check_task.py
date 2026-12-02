@@ -74,6 +74,13 @@ check("scenario stays an enum", isinstance(t2.detail.scenario, ScenarioType),
 check("loops_done kept its count", t2.detail.loops_done == 26,
       str(t2.detail.loops_done))
 
+# Every scenario survives build_task. The clamp there once stopped at 4, so a
+# Grand Masters task (5) would have quietly built as Grand Concert.
+for _s in ScenarioType:
+    _t = build_task(LOOP, 1, "s", None, dict(REAL, scenario=_s.value))
+    check(f"scenario {_s.name} builds as itself", _t.detail.scenario is _s,
+          str(_t.detail.scenario))
+
 print("\npayloads that must not raise")
 try:
     empty = build_task(LOOP, 1, "empty", None, {})

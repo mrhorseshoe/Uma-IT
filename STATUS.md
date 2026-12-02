@@ -202,10 +202,15 @@ in it are from the time each entry was written.
       needs both sets under 9 rows — about 7% of tiebreaks — and has not come up
       in a real career. Covered by `check_spark.py` and by the 137 captured
       selection frames, not by the game
-- [ ] **The agenda first-click retry.** The first Load List click of a run does
-      not take; the flow reopens the list and clicks again, costing ~10s. It
-      happens once per career, every career. Three hypotheses have each been
-      disproved by measurement and the cause is still unknown. Harmless
+- [x] **The agenda first-click retry** — solved 1 Dec 2026. The first click
+      always worked: the game raises Overwrite only when there is a schedule to
+      replace, and a fresh career has none (goal races do not count - My
+      Agendas reads "Currently Scheduled Races: 0"). The bot waited for a
+      dialog that never comes, called it a miss and loaded again, ~10 s and a
+      warning every career. Seen live on Grand Concert and Grand Masters; an
+      editor frame with the list gone after a load click is now a finished load
+      — `check_agenda.py` pins it, and the start dialog's race counts remain
+      the check on what loaded
 - [ ] **The watchdog capture stall** inherited from the parent: `get_screen`
       occasionally returns byte-identical frames during the countdown, which
       trips the 30s watchdog and restarts the game. The in-game clock keeps
