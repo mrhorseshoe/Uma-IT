@@ -619,6 +619,39 @@ def _capture_unrecognised_frame(ctx, streak: int):
         log.debug(f"unrecognised-frame capture failed: {e}")
 
 
+# Unknown frames in a row before looking for the Team Trials header. Not the
+# first: a scene change passes through a frame or two nobody knows.
+TT_RESUME_AFTER = 3
+
+
+def _resume_team_trials(ctx) -> bool:
+    """A Team Trials screen with no session running: start one to finish it.
+
+    These screens are the session's, and the ordinary handlers know none of
+    them. The team result has no bottom nav for the Home press and no Next the
+    blind fallback recognises, so on 2 Dec - the bot stopped mid-race and
+    started again - it sat there until the game was restarted, four and a half
+    minutes. A session knows the way through the results and back to Home, and
+    hands the run back when it gets there.
+
+    Only when the task asks for team trials: a session goes on to spend what
+    RP there is, and that is the user's call.
+    """
+    if ctx.current_screen is None or not team_trials.wanted(ctx) or team_trials.active(ctx):
+        return False
+    try:
+        img = cv2.cvtColor(ctx.current_screen, cv2.COLOR_BGR2GRAY)
+        if not team_trials.on_team_trials_screen(img):
+            return False
+    except Exception as e:
+        log.debug(f"Team Trials header probe failed: {e}")
+        return False
+    log.info("Left on a Team Trials screen - starting a session to finish it")
+    ctx.task.detail.tt_pending = True
+    ctx.career.unknown_frames = 0
+    return True
+
+
 def script_not_found_ui(ctx):
     """The blind fallback, for a frame matching no screen at all.
 
@@ -650,6 +683,8 @@ def script_not_found_ui(ctx):
         career.unknown_frames = seen
         if seen == UNKNOWN_CAPTURE_AFTER:
             _capture_unrecognised_frame(ctx, seen)
+        if seen >= TT_RESUME_AFTER and _resume_team_trials(ctx):
+            return
         if seen % UNKNOWN_FRAMES_BEFORE_HOME == 0:
             log.warning(f"{seen} frames in a row match no screen - pressing Home "
                         f"to get back to something known")

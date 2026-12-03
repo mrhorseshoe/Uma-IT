@@ -211,6 +211,17 @@ in it are from the time each entry was written.
       editor frame with the list gone after a load click is now a finished load
       — `check_agenda.py` pins it, and the start dialog's race counts remain
       the check on what loaded
+- [x] **Starting on a leftover Team Trials result screen** — fixed 2 Dec 2026.
+      Stopped mid-race and started again, the new session did not know it was
+      in a race, so the results Next was off limits; it backed out six times on
+      a screen with no Back and stood down, and the ordinary handlers took 4.5
+      minutes and a game restart to reach Home. Both now read the "Team Trials"
+      header: a session counts it as inside its flow, and the unknown-frame
+      fallback starts a session to finish the screen (only when the task has
+      team trials on) — `check_team_trials.py` pins it against real pixels. The
+      per-race results screen itself was never captured, so whether it carries
+      the header is unproven; if it does not, the fallback's Next probe gets
+      past it and the header catches the team result after it
 - [ ] **The watchdog capture stall** inherited from the parent: `get_screen`
       occasionally returns byte-identical frames during the countdown, which
       trips the 30s watchdog and restarts the game. The in-game clock keeps

@@ -766,5 +766,95 @@ older = build_task(TaskExecuteMode.TASK_EXECUTE_MODE_LOOP, 1, "tt", None, {})
 check("a task saved before the feature restores with it off",
       older.detail.team_trials_while_waiting is False and older.detail.tt_pending is False)
 
+
+# 2 Dec: stopped mid-race and started again, the new session knew nothing of
+# the race. It backed out of a results screen with no Back, stood down, and
+# the ordinary handlers took 4.5 minutes and a game restart to reach Home.
+print("\nthe Team Trials header, against real pixels")
+tt.ocr_line = real_ocr
+
+
+def _header_frame(name):
+    top = _cv2.imread(f'resource/uma_it/fixture/{name}', 0)
+    if top is None:
+        return None
+    frame = _np.zeros((1280, 720), _np.uint8)
+    frame[0:200, :] = top
+    return frame
+
+
+for name, expected in [('tt_header_team_result.png', True),
+                       ('tt_header_select_opponent.png', True),
+                       ('home_header.png', False)]:
+    frame = _header_frame(name)
+    check(f"{name} loads", frame is not None)
+    if frame is not None:
+        check(f"  reads as {'a Team Trials screen' if expected else 'not one'}",
+              tt.on_team_trials_screen(frame) is expected)
+check("a black frame is not one",
+      tt.on_team_trials_screen(_np.zeros((1280, 720), _np.uint8)) is False)
+
+print("\na session that did not see its race start picks it up from the header")
+real_header = tt.on_team_trials_screen
+tt.image_match = lambda _img, _t: Found(False)
+tt.on_team_trials_screen = lambda _img: True
+ctx = FakeCtx(team_trials_while_waiting=True)
+ctx.career.tt_started_at = time.time() - 30
+ctx.career.tt_last_action_at = time.time() - 30
+claimed = tt.run_frame(ctx)
+check("the frame is claimed and nothing is clicked", claimed and ctx.ctrl.clicks == [],
+      str(ctx.ctrl.clicks))
+check("  it counts as inside the flow", ctx.career.tt_in_flow is True)
+check("  and as raced, so it is not backed out of", ctx.career.tt_raced is True)
+only(T.REF_NEXT)
+tt.run_frame(ctx)
+check("  so the results Next is pressed on the next frame",
+      ctx.ctrl.clicks == [(300, 900, "Team trials - Next"), NAME(P.TT_NEXT_AFTER)],
+      str(ctx.ctrl.clicks))
+
+tt.image_match = lambda _img, _t: Found(False)
+tt.on_team_trials_screen = lambda _img: False
+ctx = FakeCtx(team_trials_while_waiting=True)
+ctx.career.tt_started_at = time.time() - 30
+ctx.career.tt_last_action_at = time.time() - 30
+tt.run_frame(ctx)
+check("without the header it still backs out, as before",
+      ctx.ctrl.clicks == [NAME(P.TT_BACK)] and ctx.career.tt_in_flow is False,
+      f"{ctx.ctrl.clicks} {ctx.career.tt_in_flow}")
+
+print("\na Team Trials screen with no session running starts one")
+
+
+def _unknown_ctx(**settings):
+    ctx = FakeCtx(**settings)
+    ctx.task.detail.tt_pending = False
+    ctx.career.unknown_frames = dialogs.TT_RESUME_AFTER - 1
+    return ctx
+
+
+tt.on_team_trials_screen = lambda _img: True
+ctx = _unknown_ctx(team_trials_while_waiting=True)
+check("the header starts a session", dialogs._resume_team_trials(ctx) is True
+      and ctx.task.detail.tt_pending is True)
+real_escape = dialogs._escape
+dialogs._escape = lambda *_a, **_k: None
+ctx = _unknown_ctx(team_trials_while_waiting=True)
+dialogs.script_not_found_ui(ctx)
+check("  from the unknown-frame fallback, clicking nothing",
+      ctx.task.detail.tt_pending is True and ctx.ctrl.clicks == [], str(ctx.ctrl.clicks))
+ctx = _unknown_ctx(team_trials_while_waiting=True)
+ctx.career.unknown_frames = 0
+dialogs.script_not_found_ui(ctx)
+check("  but not on the first unknown frame", ctx.task.detail.tt_pending is False)
+dialogs._escape = real_escape
+ctx = _unknown_ctx()
+check("not when the task does not ask for team trials",
+      dialogs._resume_team_trials(ctx) is False and ctx.task.detail.tt_pending is False)
+tt.on_team_trials_screen = lambda _img: False
+ctx = _unknown_ctx(team_trials_while_waiting=True)
+check("not without the header", dialogs._resume_team_trials(ctx) is False
+      and ctx.task.detail.tt_pending is False)
+tt.on_team_trials_screen = real_header
+
 print(f"\n{len(failures)} failed")
 sys.exit(1 if failures else 0)

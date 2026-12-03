@@ -346,6 +346,33 @@ def is_rp_prompt(body: str) -> bool:
     return 'rp' in text and 'tp' not in text
 
 
+# Where the "Team Trials" header sits: at the very top on the result screens,
+# which hide the status bar, and under the status bar on the pages that show
+# it. Measured 2 Dec on the WIN team result and the Select Opponent page; no
+# Home, career or unknown-frame capture reads anything like it at either spot.
+HEADER_REGIONS = [(5, 45, 10, 220), (155, 195, 10, 220)]   # y1, y2, x1, x2
+
+
+def on_team_trials_screen(img) -> bool:
+    """True when the frame carries the Team Trials header.
+
+    The proof a session needs when it did not watch itself get there. On
+    2 Dec the bot was stopped mid-race and started again: the new session
+    knew nothing of the race, so the results Next - which only counts inside
+    the flow - was off limits. It backed out six times on a screen with no
+    Back, stood down, and the ordinary handlers, which do not know these
+    screens, took four and a half minutes and a game restart to get Home.
+    """
+    for y1, y2, x1, x2 in HEADER_REGIONS:
+        try:
+            text = (ocr_line(img[y1:y2, x1:x2]) or '').strip()
+        except Exception:
+            continue
+        if text and find_similar_text(text, ['Team Trials'], 0.8) == 'Team Trials':
+            return True
+    return False
+
+
 # Ordered: the first crop found on the frame decides the click. Out-of-RP comes
 # first so a session ends rather than starting another race it cannot pay for.
 RULES = [
@@ -564,6 +591,18 @@ def run_frame(ctx) -> bool:
             return True
 
     if title and _route_dialog(ctx, title):
+        career.tt_last_action_at = now
+        return True
+
+    # A screen of the session's own that no rule names - the race results, met
+    # by a session that did not see the race start. The header says where it
+    # is: count it as inside the flow, so the results Next is allowed, and as
+    # raced, so it is not backed out of. Back does nothing on these screens.
+    if not getattr(career, 'tt_in_flow', False) and on_team_trials_screen(img):
+        log.info("Team trials: already on a Team Trials screen - picking the "
+                 "session up from here")
+        career.tt_in_flow = True
+        career.tt_raced = True
         career.tt_last_action_at = now
         return True
 
