@@ -76,6 +76,9 @@ check("  and the count matches the list it describes",
 tmp = tempfile.mkdtemp(prefix="uma_it_skills_")
 skills_db.USER_PATH = os.path.join(tmp, 'skills.json')
 skills_db.CONFIG_PATH = os.path.join(tmp, 'source.json')
+# The note beside the list too: without this every run left a 2-skill note
+# in the real userdata/ (found 14 Dec 2026).
+skills_db.META_USER = os.path.join(tmp, 'skills_meta.json')
 skills_db.SHIPPED_PATH = os.path.join(tmp, 'shipped.json')
 with open(skills_db.SHIPPED_PATH, 'w', encoding='utf-8') as f:
     json.dump([{'name': 'Corner Acceleration'}, {'name': 'Straightaway Adept'}], f)
@@ -205,5 +208,54 @@ check("  and names what it tried, so the message can say where to look",
       bool(res4.get('tried')), str(res4))
 
 shutil.rmtree(tmp, ignore_errors=True)
+print("\nevolution skills")
+# Measured 14 Dec 2026: rarity 6, one per skill_upgrade_description row, and
+# the gold skill each upgrades is the one its trainee unlocks at the same
+# awakening level. Built here as the game has it: trainee 100101 unlocks the
+# gold 'Gourmand' at level 3, and its level-3 evolution is 'Gluttonous Ruler'.
+evo = os.path.join(tmp, 'evo', 'master.mdb')
+os.makedirs(os.path.dirname(evo))
+con = sqlite3.connect(evo)
+con.execute("CREATE TABLE skill_data (id INTEGER PRIMARY KEY, rarity INTEGER)")
+con.execute('CREATE TABLE text_data (id INTEGER PRIMARY KEY AUTOINCREMENT, '
+            'category INTEGER, "index" INTEGER, text TEXT)')
+con.execute("CREATE TABLE card_data (id INTEGER PRIMARY KEY, available_skill_set_id INTEGER)")
+con.execute("CREATE TABLE available_skill_set (id INTEGER PRIMARY KEY, "
+            "available_skill_set_id INTEGER, skill_id INTEGER, need_rank INTEGER)")
+con.execute("CREATE TABLE skill_upgrade_description (id INTEGER PRIMARY KEY, "
+            "card_id INTEGER, rank INTEGER, skill_id INTEGER)")
+for sid, rarity, name in [(200512, 1, 'Homestretch Haste'), (201352, 1, 'Hydrate'),
+                          (201351, 2, 'Gourmand'), (200612, 1, 'Outer Swell'),
+                          (100101111, 6, 'Gluttonous Ruler'),
+                          (210062, 1, 'Glittering Star'), (100502211, 6, 'Glittering Star')]:
+    con.execute("INSERT INTO skill_data VALUES (?, ?)", (sid, rarity))
+    con.execute('INSERT INTO text_data (category, "index", text) VALUES (?, ?, ?)',
+                (skills_db.CAT_SKILL_NAME, sid, name))
+con.execute("INSERT INTO card_data VALUES (100101, 100101)")
+# Level 3 also unlocks a white skill: only the gold one is the base.
+for i, (sid, rank) in enumerate([(200512, 0), (201352, 3), (201351, 3), (200612, 4)], 1):
+    con.execute("INSERT INTO available_skill_set VALUES (?, 100101, ?, ?)", (i, sid, rank))
+con.execute("INSERT INTO skill_upgrade_description VALUES (100101111, 100101, 3, 100101111)")
+con.commit()
+con.close()
+
+by_name = {s['name']: s for s in skills_db.read_game_skills(evo)}
+ruler = by_name.get('Gluttonous Ruler', {})
+check("an evolution is marked as one", ruler.get('rarity') == 'Evolved'
+      and ruler.get('purchase_option') == 'Evolution', str(ruler))
+check("  and names the gold skill it comes from, not the white one beside it",
+      ruler.get('evolves_from') == ['Gourmand'], str(ruler.get('evolves_from')))
+check("the gold skill itself stays buyable",
+      by_name.get('Gourmand', {}).get('purchase_option') == 'Direct'
+      and 'evolves_from' not in by_name.get('Gourmand', {}))
+check("a name that is both keeps the buyable record",
+      by_name.get('Glittering Star', {}).get('purchase_option') == 'Direct',
+      str(by_name.get('Glittering Star')))
+old = os.path.join(tmp, 'old', 'master.mdb')
+os.makedirs(os.path.dirname(old))
+fake_mdb(old, ['Beast Mode', 'Aspire'])
+check("a database from before evolutions still reads",
+      [s['purchase_option'] for s in skills_db.read_game_skills(old)] == ['Direct', 'Direct'])
+
 print(f"\n{len(failures)} failed")
 sys.exit(1 if failures else 0)

@@ -5921,5 +5921,3796 @@
   "description": "With 200 meters remaining in the race, your speed will increase if you're within 10 meters from the first place; it will increase greatly if you're within 5 metersSeeking the Pearl (Original)'s unique",
   "purchase_option": "Direct",
   "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Engines-LIT!",
+  "name": "Engines LIT!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Very slightly increase velocity continuously for an extremely long duration when leading by a fair margin halfway through mid-race, but very slightly lose steam at the end of late-race.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Ding-Dong,-Boo!",
+  "name": "Ding Dong, Boo!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase velocity when dueling. If it's a dirt race, chomp on fiercely to also increase acceleration.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Raise-My-Soul's-Blade!",
+  "name": "Raise My Soul's Blade!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity when positioned toward the front late-race with 400m remaining. Increase velocity greatly instead if it's a G1 or similarly major race and the skill user is favored.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Laugh-at-the-Odds",
+  "name": "Laugh at the Odds",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity when well-positioned with 400m or less remaining after trying to pass another runner on the final corner or later. If unfavored, greatly increase velocity instead.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Lyrical-Journey",
+  "name": "Lyrical Journey",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase velocity continuously when toward the back sometime upon approaching late-race. Effect increases if far from the lead and the race is medium or long.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Hands-in-the-Air-Like-Ya-Don't-Care!",
+  "name": "Hands in the Air Like Ya Don't Care!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately crank the velocity when vibing toward the front sometime upon approaching late-race. If it's like a sprint or mile race or smth, moderately crank the velocity CONTINUOUSLY!",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Turbo-BLAST!",
+  "name": "Turbo BLAST!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly increase velocity continuously for an extremely long duration when leading by a fair margin halfway through mid-race, but very slightly lose steam at the end of late-race.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Ever-Supreme",
+  "name": "Ever Supreme",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "If the skill user ran calmly, moderately surge ahead and very slightly intimidate the first 4 runners when positioned toward the back at the start of late-race.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Never-Say-Never",
+  "name": "Never Say Never",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase velocity when positioned toward the front with 300m remaining. If it's a dirt race and the skill user is close to the lead, also moderately surge ahead.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Into-High-Gear!",
+  "name": "Into High Gear!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "If positioned midpack on a downhill mid-race or later, increase velocity for a moderate duration after the downhill. If it's at Tokyo Racecourse, also kick into high gear.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Queen's-Lumination",
+  "name": "Queen's Lumination",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase velocity continuously when toward the front on a straight in the second half of the race. Effect increases if leading and close to the runner behind.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Free-from-the-Ashes",
+  "name": "Free from the Ashes",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity when in the front part of the pack on the latter half of the final corner late-race. If the race is long and the user engaged in a challenge mid-race, massively increase instead.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Lightning-Flare",
+  "name": "Lightning Flare",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase velocity continuously when the skill user activates 2 skills mid-race. Increase this skill's effectiveness if the user activates another skill while it's active (up to 2 times).",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_A-Warm-Cup-for-You",
+  "name": "A Warm Cup for You",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a moderate duration when 2nd or worse and within 4 lengths of the lead on a downhill just before late-race. If the race is medium, also very slightly increase acceleration.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Fresh☆Parlor",
+  "name": "Fresh☆Parlor",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase velocity continuously when positioned toward the front in the early part of mid-race. Oh, and have a dollop of moderate endurance recovery too!",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Firelight",
+  "name": "Firelight",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity on the final straight after pressuring a runner toward the back on a corner late-race. Effect increases for each time the user passed a runner on a corner late-race.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Rain-Cloud-Bolt",
+  "name": "Rain Cloud Bolt",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Shine brilliantly, increasing velocity and moderately recovering endurance when positioned midpack around halfway through the race.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Bring-on-the-Banquet!",
+  "name": "Bring on the Banquet!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Surge ahead for a moderate duration and very slightly increase acceleration when positioned toward the front on a late-race corner far from the finish.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Crescent-Gale",
+  "name": "Crescent Gale",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity on a corner. (Front Runner)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Sharp-Streak",
+  "name": "Sharp Streak",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity on a straight. (Late Surger)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Sharp-Arc",
+  "name": "Sharp Arc",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity on a corner. (Late Surger)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Master-of-Declines",
+  "name": "Master of Declines",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity on a downhill.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Risk-Taker",
+  "name": "Risk-Taker",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Very occasionally tap into untold inner strength, moderately increasing Speed, Power, and Guts. More likely to activate when skill user is unfavored.",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Razor-Sharp-Steps",
+  "name": "Razor-Sharp Steps",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration in the early part of late-race if the skill user stayed toward the back without rushing until the start of late-race. (End Closer)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Sharp-Steps",
+  "name": "Sharp Steps",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly increase acceleration in the early part of late-race if the skill user stayed toward the back without rushing until the start of late-race. (End Closer)",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Gonna-Be-Ur-#1-FRFR",
+  "name": "Gonna Be Ur #1 FRFR",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Press coverage goes to the skill user's head, moderately increasing chance of rushing.",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Beautiful-Form",
+  "name": "Beautiful Form",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Surge ahead when positioned toward the back on a third corner just before the final corner. (Medium/Long)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Break-the-Mold",
+  "name": "Break the Mold",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly surge ahead when positioned toward the back on a third corner just before the final corner. (Medium/Long)",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Superb-Gait",
+  "name": "Superb Gait",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity mid-race. (Mile/Medium)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Graceful-Gait",
+  "name": "Graceful Gait",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly increase velocity mid-race. (Mile/Medium)",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Vying-for-the-Throne",
+  "name": "Vying for the Throne",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "When positioned midpack or further back on the final corner, slightly decrease the velocity of 3 runners ahead and 3 behind. Increase skill user's velocity. (Late Surger)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Creeping-Pressure",
+  "name": "Creeping Pressure",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "When positioned midpack or further back on the final corner, minimally decrease the velocity of 3 runners ahead and 3 behind. Slightly increase skill user's velocity. (Late Surger)",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Divine-Speed",
+  "name": "Divine Speed",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Surge ahead and slightly recover endurance sometime during the second half of the race.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_High-Speed",
+  "name": "High Speed",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly surge ahead and minimally recover endurance sometime during the second half of the race.",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Miracle-for-My-Future",
+  "name": "Miracle for My Future",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration late-race to pull off a miracle. (Sprint)",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Wisdom-of-the-Sun",
+  "name": "Wisdom of the Sun",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity when engaging in a challenge mid-race. Increase this skill's effectiveness based on the number of skills the user has learned.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Sun's-Blessing",
+  "name": "Sun's Blessing",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly increase velocity when engaging in a challenge mid-race. Increase this skill's effectiveness based on the number of skills the user has learned.",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Wisdom-of-the-Sea",
+  "name": "Wisdom of the Sea",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration in the early part of early-race. Increase this skill's effectiveness based on the number of skills the user has learned.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Sea's-Blessing",
+  "name": "Sea's Blessing",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly increase acceleration in the early part of early-race. Increase this skill's effectiveness based on the number of skills the user has learned.",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Wisdom-of-the-Earth",
+  "name": "Wisdom of the Earth",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity around halfway through late-race. Increase this skill's effectiveness based on the number of skills the user has learned.",
+  "purchase_option": "Direct",
+  "rarity": "Rare"
+ },
+ {
+  "skill_id": "G_Earth's-Blessing",
+  "name": "Earth's Blessing",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly increase velocity around halfway through late-race. Increase this skill's effectiveness based on the number of skills the user has learned.",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Sprint-Race-Enthusiast",
+  "name": "Sprint Race Enthusiast",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance in turf sprint races. (Event Exclusive)",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Dirt-Race-Enthusiast",
+  "name": "Dirt Race Enthusiast",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance in medium-distance dirt races. (Event Exclusive)",
+  "purchase_option": "Direct",
+  "rarity": "Normal"
+ },
+ {
+  "skill_id": "G_Gluttonous-Ruler",
+  "name": "Gluttonous Ruler",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Gourmand"
+  ]
+ },
+ {
+  "skill_id": "G_Accelerating-to-My-Dreams!",
+  "name": "Accelerating to My Dreams!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity during the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "In Body and Mind"
+  ]
+ },
+ {
+  "skill_id": "G_Sunshine-'n'-Spirit!",
+  "name": "Sunshine 'n' Spirit!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned midpack or further back mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Fast & Furious"
+  ]
+ },
+ {
+  "skill_id": "G_Ruler-of-Summer",
+  "name": "Ruler of Summer",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration after passing another runner mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "It's On!"
+  ]
+ },
+ {
+  "skill_id": "G_Overwhelming-Advance",
+  "name": "Overwhelming Advance",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity, very slightly increase acceleration, and slightly recover endurance after passing another runner late-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Overwhelming Pressure"
+  ]
+ },
+ {
+  "skill_id": "G_Gutsiest-in-Japan",
+  "name": "Gutsiest in Japan",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Take inspiration from everyone's hopes, greatly increasing velocity on the final corner. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Best in Japan"
+  ]
+ },
+ {
+  "skill_id": "G_Fully-Focused",
+  "name": "Fully Focused",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Decrease time lost to slow starts and slightly increase acceleration at the start of the race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Concentration"
+  ]
+ },
+ {
+  "skill_id": "G_Otherworldly-Front-Runner",
+  "name": "Otherworldly Front-Runner",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly surge ahead when leading on the final corner. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Unrestrained"
+  ]
+ },
+ {
+  "skill_id": "G_Talented-Technique",
+  "name": "Talented Technique",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and moderately increase velocity when moving sideways. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Technician"
+  ]
+ },
+ {
+  "skill_id": "G_Teio-Step",
+  "name": "Teio Step",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase navigation for a medium duration and moderately increase velocity and acceleration mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Lightning Step"
+  ]
+ },
+ {
+  "skill_id": "G_Racing-Prodigy",
+  "name": "Racing Prodigy",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Race Planner"
+  ]
+ },
+ {
+  "skill_id": "G_To-the-Ends-of-the-Earth",
+  "name": "To the Ends of the Earth",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when moving sideways. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Miraculous Step"
+  ]
+ },
+ {
+  "skill_id": "G_Let's-Floor-It,-Baby!",
+  "name": "Let's Floor It, Baby!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Changing Gears"
+  ]
+ },
+ {
+  "skill_id": "G_Revved-Up-Red-Hot",
+  "name": "Revved Up Red-Hot",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when leading in the second half of the race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Step on the Gas!"
+  ]
+ },
+ {
+  "skill_id": "G_You-Can't-Handle-Me-☆",
+  "name": "You Can't Handle Me ☆",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance on an uphill. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Restless"
+  ]
+ },
+ {
+  "skill_id": "G_Queen-of-the-Stage",
+  "name": "Queen of the Stage",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front upon approaching mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Mile Maven"
+  ]
+ },
+ {
+  "skill_id": "G_Dazzling-Star",
+  "name": "Dazzling Star",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when trying to pass another runner. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Big-Sisterly"
+  ]
+ },
+ {
+  "skill_id": "G_Entertainer",
+  "name": "Entertainer",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Race Planner"
+  ]
+ },
+ {
+  "skill_id": "G_Stunning-Trick",
+  "name": "Stunning Trick",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "When positioned toward the front mid-race and a runner behind rushes, reduce that runner's endurance and increase the skill user's own velocity.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Tantalizing Trick"
+  ]
+ },
+ {
+  "skill_id": "G_Kasamatsu's-Bottomless-Pit",
+  "name": "Kasamatsu's Bottomless Pit",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Gourmand"
+  ]
+ },
+ {
+  "skill_id": "G_Cornered-by-the-Beast",
+  "name": "Cornered by the Beast",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly recover endurance on corners.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Corner Connoisseur"
+  ]
+ },
+ {
+  "skill_id": "G_Full-Belly,-Full-Energy",
+  "name": "Full Belly, Full Energy",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Gourmand"
+  ]
+ },
+ {
+  "skill_id": "G_Holiday-Miracle",
+  "name": "Holiday Miracle",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when near the inner rail on the final corner. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Innate Experience"
+  ]
+ },
+ {
+  "skill_id": "G_Her-Lordship-Seeth-All",
+  "name": "Her Lordship Seeth All",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately widen field of view and slightly recover endurance when moving sideways. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "The Coast Is Clear!"
+  ]
+ },
+ {
+  "skill_id": "G_It's-All-Goin'-Downhill-from-Here!",
+  "name": "It's All Goin' Downhill from Here!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity on a downhill. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Go-Home Specialist"
+  ]
+ },
+ {
+  "skill_id": "G_Golshi's-Out-of-Body-Experience",
+  "name": "Golshi's Out-of-Body Experience",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when near the inner rail on the final corner. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Innate Experience"
+  ]
+ },
+ {
+  "skill_id": "G_Have-Some-Squid,-Kid!",
+  "name": "Have Some Squid, Kid!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the back mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Elated"
+  ]
+ },
+ {
+  "skill_id": "G_A-Swig-of-Strength",
+  "name": "A Swig of Strength",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when entering a mid-race straight.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Breath of Fresh Air"
+  ]
+ },
+ {
+  "skill_id": "G_Feet-of-Fury",
+  "name": "Feet of Fury",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration when positioned toward the back late-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Furious Feat"
+  ]
+ },
+ {
+  "skill_id": "G_Cuttin'-Through!",
+  "name": "Cuttin' Through!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase maneuverability and slightly recover endurance when the way ahead is blocked in the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "No Stopping Me!"
+  ]
+ },
+ {
+  "skill_id": "G_Kick-It-into-Top-Gear!",
+  "name": "Kick It into Top Gear!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Massively increase velocity when positioned 2nd or later within 4 lengths of the lead on the final straight. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Top Gear"
+  ]
+ },
+ {
+  "skill_id": "G_Perfectly-Tuned",
+  "name": "Perfectly Tuned",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when positioned toward the front mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Killer Tunes"
+  ]
+ },
+ {
+  "skill_id": "G_First-Place-Is-MINE!",
+  "name": "First Place Is MINE!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Race Planner"
+  ]
+ },
+ {
+  "skill_id": "G_Rough-Queen",
+  "name": "Rough Queen",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance on an uphill. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Restless"
+  ]
+ },
+ {
+  "skill_id": "G_Door-to-My-Dream",
+  "name": "Door to My Dream",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Massively increase velocity when leading on the final straight with another runner within 1 length behind. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Can't Even Catch My Shadow"
+  ]
+ },
+ {
+  "skill_id": "G_Shootin'-Straight-Ahead!",
+  "name": "Shootin' Straight Ahead!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Changing Gears"
+  ]
+ },
+ {
+  "skill_id": "G_Frontier-Spirit",
+  "name": "Frontier Spirit",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front upon approaching mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Mile Maven"
+  ]
+ },
+ {
+  "skill_id": "G_Takin'-Y'all-on-a-Wild-Ride!",
+  "name": "Takin' Y'all on a Wild Ride!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front upon approaching mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Mile Maven"
+  ]
+ },
+ {
+  "skill_id": "G_May-the-Best-Uma-Win!",
+  "name": "May the Best Uma Win!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view when positioned toward the front in the early part of late-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Neck and Neck"
+  ]
+ },
+ {
+  "skill_id": "G_Yamato-Nadeshiko",
+  "name": "Yamato Nadeshiko",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dominator"
+  ]
+ },
+ {
+  "skill_id": "G_Indomitable-Spirit",
+  "name": "Indomitable Spirit",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view when positioned midpack or further back in the early part of late-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "On Your Left!"
+  ]
+ },
+ {
+  "skill_id": "G_Comforting-Heal",
+  "name": "Comforting Heal",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Cooldown"
+  ]
+ },
+ {
+  "skill_id": "G_The-Magic-of-Courage",
+  "name": "The Magic of Courage",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned midpack or further back mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Relax"
+  ]
+ },
+ {
+  "skill_id": "G_Cry-of-Victory",
+  "name": "Cry of Victory",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity and very slightly increase acceleration when trying to pass another runner on the final corner or later. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Unyielding"
+  ]
+ },
+ {
+  "skill_id": "G_Pororoca-Roar",
+  "name": "Pororoca Roar",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity in the last spurt when positioned toward the back late-race. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Sturm und Drang"
+  ]
+ },
+ {
+  "skill_id": "G_As-Befits-a-Mejiro",
+  "name": "As Befits a Mejiro",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Vanguard Spirit"
+  ]
+ },
+ {
+  "skill_id": "G_Top-Class-Composure",
+  "name": "Top-Class Composure",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front upon approaching mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Calm and Collected"
+  ]
+ },
+ {
+  "skill_id": "G_Rigorous-Rest",
+  "name": "Rigorous Rest",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Cooldown"
+  ]
+ },
+ {
+  "skill_id": "G_Above-the-Cloudline",
+  "name": "Above the Cloudline",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity on a straight.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Beeline Burst"
+  ]
+ },
+ {
+  "skill_id": "G_Classy-Summer",
+  "name": "Classy Summer",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front upon approaching late-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Headliner"
+  ]
+ },
+ {
+  "skill_id": "G_An-Earnest-Breather",
+  "name": "An Earnest Breather",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "If the skill user began the race without a late start, massively recover endurance in the early part of mid-race. (Pace, Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Heart All Set"
+  ]
+ },
+ {
+  "skill_id": "G_Eyes-of-the-Condor",
+  "name": "Eyes of the Condor",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Widen field of view and slightly increase velocity early-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Clairvoyance"
+  ]
+ },
+ {
+  "skill_id": "G_Performing-Perfecto!",
+  "name": "Performing Perfecto!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front upon approaching mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Calm and Collected"
+  ]
+ },
+ {
+  "skill_id": "G_Heroic-Flurry",
+  "name": "Heroic Flurry",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase passing ability when positioned near the back late-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Furious Feat"
+  ]
+ },
+ {
+  "skill_id": "G_Rising-Condor",
+  "name": "Rising Condor",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration after passing from the outside on the final corner. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Rising Dragon"
+  ]
+ },
+ {
+  "skill_id": "G_Entrance-of-the-Centurial-Overlord!",
+  "name": "Entrance of the Centurial Overlord!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front on the final corner. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Speed Star"
+  ]
+ },
+ {
+  "skill_id": "G_The-Leading-Actor",
+  "name": "The Leading Actor",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Killer Tunes"
+  ]
+ },
+ {
+  "skill_id": "G_Maestro-of-the-Waltz",
+  "name": "Maestro of the Waltz",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance on a corner.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Swinging Maestro"
+  ]
+ },
+ {
+  "skill_id": "G_Never-a-Beat-Late!",
+  "name": "Never a Beat Late!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front upon approaching late-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Headliner"
+  ]
+ },
+ {
+  "skill_id": "G_Decisive-Strike",
+  "name": "Decisive Strike",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity on a straight.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Beeline Burst"
+  ]
+ },
+ {
+  "skill_id": "G_In-the-Wolf's-Maw",
+  "name": "In the Wolf's Maw",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity during the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "In Body and Mind"
+  ]
+ },
+ {
+  "skill_id": "G_Blazing-Wolf",
+  "name": "Blazing Wolf",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when trying to pass another runner in the second half of the race. (Pace/Late)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Hot Pursuit"
+  ]
+ },
+ {
+  "skill_id": "G_Ravenous-Beast",
+  "name": "Ravenous Beast",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration late-race if the skill user led or was within 4 lengths of the lead just before late-race. (Pace, Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Beast Mode"
+  ]
+ },
+ {
+  "skill_id": "G_Eyes-of-an-Emperor",
+  "name": "Eyes of an Emperor",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly surge ahead late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dominator"
+  ]
+ },
+ {
+  "skill_id": "G_Unquestioned-Might",
+  "name": "Unquestioned Might",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance on corners, increasing velocity for a medium duration.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Professor of Curvature"
+  ]
+ },
+ {
+  "skill_id": "G_Unwavering-Expression",
+  "name": "Unwavering Expression",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance when positioned toward the front upon approaching mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Calm and Collected"
+  ]
+ },
+ {
+  "skill_id": "G_Autumn-Grace",
+  "name": "Autumn Grace",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance in autumn races, greatly increasing Speed and Power.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Fall Frenzy"
+  ]
+ },
+ {
+  "skill_id": "G_As-the-Empress-Wills",
+  "name": "As the Empress Wills",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front late-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dazzling Disorientation"
+  ]
+ },
+ {
+  "skill_id": "G_Untouchable-Beauty",
+  "name": "Untouchable Beauty",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase navigation and slightly surge ahead late-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Lane Legerdemain"
+  ]
+ },
+ {
+  "skill_id": "G_Dignified-Empress",
+  "name": "Dignified Empress",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when trying to pass another runner. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Big-Sisterly"
+  ]
+ },
+ {
+  "skill_id": "G_Moonlight-Sommelier",
+  "name": "Moonlight Sommelier",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly surge ahead on a corner.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Corner Connoisseur"
+  ]
+ },
+ {
+  "skill_id": "G_Ultimate-Uma-Simp",
+  "name": "Ultimate Uma Simp",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when near several other runners.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Superstan"
+  ]
+ },
+ {
+  "skill_id": "G_Best-View-of-Anyone!",
+  "name": "Best View of Anyone!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "For a medium duration, increase navigation and moderately increase acceleration late-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Lead the Charge!"
+  ]
+ },
+ {
+  "skill_id": "G_Run-Like-the-Fic's-Due-Tomorrow!",
+  "name": "Run Like the Fic's Due Tomorrow!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance after passing another runner mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "It's On!"
+  ]
+ },
+ {
+  "skill_id": "G_Back-for-More-Moe!",
+  "name": "Back for More Moe!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when positioned toward the back mid-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Can't Keep Me Down"
+  ]
+ },
+ {
+  "skill_id": "G_Quick-Reel",
+  "name": "Quick Reel",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when in the lead by a fair margin mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Vanguard Spirit"
+  ]
+ },
+ {
+  "skill_id": "G_Breakaway-Scheme",
+  "name": "Breakaway Scheme",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front mid-race. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Escape Artist"
+  ]
+ },
+ {
+  "skill_id": "G_Run-If-You-Can-♪",
+  "name": "Run If You Can ♪",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when positioned toward the front mid-race. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Escape Artist"
+  ]
+ },
+ {
+  "skill_id": "G_Record-Runner",
+  "name": "Record Runner",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when passed or engaged in a challenge early or mid-race. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Top Runner"
+  ]
+ },
+ {
+  "skill_id": "G_Gone-in-a-Flash",
+  "name": "Gone in a Flash",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned midpack or further back mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Fast & Furious"
+  ]
+ },
+ {
+  "skill_id": "G_Paradise-Tail",
+  "name": "Paradise Tail",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity after activating several skills mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Tail Nine"
+  ]
+ },
+ {
+  "skill_id": "G_A-Prayer-for-Our-Predecessors",
+  "name": "A Prayer for Our Predecessors",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Killer Tunes"
+  ]
+ },
+ {
+  "skill_id": "G_C'mon,-Let's-Do-This!",
+  "name": "C'mon, Let's Do This!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity after passing another runner mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "It's On!"
+  ]
+ },
+ {
+  "skill_id": "G_Royal-Star",
+  "name": "Royal Star",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase ability to break out of the pack and slightly recover endurance on the final corner. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Speed Star"
+  ]
+ },
+ {
+  "skill_id": "G_Heavenly-Descent",
+  "name": "Heavenly Descent",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration on a downhill. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Determined Descent"
+  ]
+ },
+ {
+  "skill_id": "G_Emboldening-Memories",
+  "name": "Emboldening Memories",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Changing Gears"
+  ]
+ },
+ {
+  "skill_id": "G_Spear-of-Morrígan",
+  "name": "Spear of Morrígan",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view when positioned toward the front in the early part of late-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Neck and Neck"
+  ]
+ },
+ {
+  "skill_id": "G_All-According-to-Plan",
+  "name": "All According to Plan",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance when positioned toward the front upon approaching mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Calm and Collected"
+  ]
+ },
+ {
+  "skill_id": "G_Strategic-Cooldown",
+  "name": "Strategic Cooldown",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Cooldown"
+  ]
+ },
+ {
+  "skill_id": "G_Very-Important-Positioning",
+  "name": "Very Important Positioning",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance when trying to pass another runner. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "VIP Pass"
+  ]
+ },
+ {
+  "skill_id": "G_Speedy-Santa",
+  "name": "Speedy Santa",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity during the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "In Body and Mind"
+  ]
+ },
+ {
+  "skill_id": "G_You-copy?",
+  "name": "You copy?",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance on a straight mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Breath of Fresh Air"
+  ]
+ },
+ {
+  "skill_id": "G_I-copy!",
+  "name": "I copy!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase maneuverability and slightly recover endurance when the way ahead is blocked in the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "No Stopping Me!"
+  ]
+ },
+ {
+  "skill_id": "G_Soft-White-Whisper",
+  "name": "Soft White Whisper",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Reduce the endurance of runners ahead and slightly increase own velocity when the way ahead is jammed mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Mystifying Murmur"
+  ]
+ },
+ {
+  "skill_id": "G_Barrel-Roll!",
+  "name": "Barrel Roll!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance with flawless cornering.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Swinging Maestro"
+  ]
+ },
+ {
+  "skill_id": "G_Coffee-Break",
+  "name": "Coffee Break",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned midpack or further back mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Relax"
+  ]
+ },
+ {
+  "skill_id": "G_Don't-Leave-Me...",
+  "name": "Don't Leave Me...",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly leech endurance from runners ahead and slightly increase velocity when positioned toward the back mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Stamina Siphon"
+  ]
+ },
+ {
+  "skill_id": "G_Overclock",
+  "name": "Overclock",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration in the start dash. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Taking the Lead"
+  ]
+ },
+ {
+  "skill_id": "G_Overcome-Any-Strife",
+  "name": "Overcome Any Strife",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Trackblazer"
+  ]
+ },
+ {
+  "skill_id": "G_Malfunction-Mitigation",
+  "name": "Malfunction Mitigation",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when positioned toward the front mid-race. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Escape Artist"
+  ]
+ },
+ {
+  "skill_id": "G_Perfect-Boost",
+  "name": "Perfect Boost",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Decrease time lost to slow starts and very slightly increase all attributes.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Concentration"
+  ]
+ },
+ {
+  "skill_id": "G_Let-Those-Muscles-SING!",
+  "name": "Let Those Muscles SING!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Killer Tunes"
+  ]
+ },
+ {
+  "skill_id": "G_Bulk-Up-&-Away!",
+  "name": "Bulk Up & Away!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity after passing another runner from the outside on the final corner. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Rising Dragon"
+  ]
+ },
+ {
+  "skill_id": "G_Helping-Grant-Your-Dream",
+  "name": "Helping Grant Your Dream",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration on a downhill. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Determined Descent"
+  ]
+ },
+ {
+  "skill_id": "G_Give-You-a-Taste-of-Glory",
+  "name": "Give You a Taste of Glory",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity on a downhill.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Master of Declines"
+  ]
+ },
+ {
+  "skill_id": "G_Full-Tank!",
+  "name": "Full Tank!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase navigation for a medium duration, moderately increase acceleration, and slightly increase velocity mid-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Perfect Prep!"
+  ]
+ },
+ {
+  "skill_id": "G_Always-Hungry-for-More!",
+  "name": "Always Hungry for More!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Gourmand"
+  ]
+ },
+ {
+  "skill_id": "G_Like-They-Do-in-the-City!",
+  "name": "Like They Do in the City!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and moderately increase navigation for a medium duration when the way ahead is blocked in the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "No Stopping Me!"
+  ]
+ },
+ {
+  "skill_id": "G_Snow-Gals-Know-Howta-Sled!",
+  "name": "Snow Gals Know Howta Sled!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase acceleration for a medium duration on a downhill. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Determined Descent"
+  ]
+ },
+ {
+  "skill_id": "G_Heroic-Determination",
+  "name": "Heroic Determination",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase acceleration and slightly surge ahead on a downhill. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Determined Descent"
+  ]
+ },
+ {
+  "skill_id": "G_Dark-Assassin",
+  "name": "Dark Assassin",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Cooldown"
+  ]
+ },
+ {
+  "skill_id": "G_I-Can-Do-This!",
+  "name": "I Can Do This!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front upon approaching mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Calm and Collected"
+  ]
+ },
+ {
+  "skill_id": "G_Trick-and-Treat",
+  "name": "Trick and Treat",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "When positioned toward the front mid-race and a runner behind rushes, reduce that runner's endurance and increase the skill user's own velocity.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Tantalizing Trick"
+  ]
+ },
+ {
+  "skill_id": "G_Stubborn-Sis",
+  "name": "Stubborn Sis",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity on an uphill. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Restless"
+  ]
+ },
+ {
+  "skill_id": "G_Wind-God's-Wrath",
+  "name": "Wind God's Wrath",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly decrease the velocity of runners behind and increase own velocity for a medium duration when positioned toward the front mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Wild Wind"
+  ]
+ },
+ {
+  "skill_id": "G_Perfect-♪-Order-Up!",
+  "name": "Perfect ♪ Order Up!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Decrease time lost to slow starts and very slightly increase all attributes.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Concentration"
+  ]
+ },
+ {
+  "skill_id": "G_Slick-Serving",
+  "name": "Slick Serving",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly increase acceleration on a corner. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Crescent Gale"
+  ]
+ },
+ {
+  "skill_id": "G_Latent-One",
+  "name": "Latent One",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dominator"
+  ]
+ },
+ {
+  "skill_id": "G_Efficient-Rest-Methodology",
+  "name": "Efficient Rest Methodology",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Race Planner"
+  ]
+ },
+ {
+  "skill_id": "G_Quiet-Promise",
+  "name": "Quiet Promise",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when following directly behind a runner. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Serenity"
+  ]
+ },
+ {
+  "skill_id": "G_Self-Destructive-Comet",
+  "name": "Self-Destructive Comet",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity in the last spurt when positioned toward the back late-race. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Sturm und Drang"
+  ]
+ },
+ {
+  "skill_id": "G_Firefighter's-Ascent",
+  "name": "Firefighter's Ascent",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity after activating several skills mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Tail Nine"
+  ]
+ },
+ {
+  "skill_id": "G_Expert-on-the-Dirt",
+  "name": "Expert on the Dirt",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and greatly recover endurance when positioned toward the back mid-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Master of the Sands"
+  ]
+ },
+ {
+  "skill_id": "G_Fan-Dance",
+  "name": "Fan Dance",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when near the inner rail on the final corner. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Innate Experience"
+  ]
+ },
+ {
+  "skill_id": "G_Standout-Step",
+  "name": "Standout Step",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view on a straight during the last spurt. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Encroaching Shadow"
+  ]
+ },
+ {
+  "skill_id": "G_Never-Ever-Give-Up",
+  "name": "Never Ever Give Up",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase acceleration and slightly increase velocity for a medium duration when trying to pass another runner. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Hard Worker"
+  ]
+ },
+ {
+  "skill_id": "G_Winning-Road",
+  "name": "Winning Road",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when positioned midpack or further back mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Fast & Furious"
+  ]
+ },
+ {
+  "skill_id": "G_Superpowered-Engines!",
+  "name": "Superpowered Engines!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration on an uphill. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "15,000,000 CC"
+  ]
+ },
+ {
+  "skill_id": "G_I-Can-Fly!",
+  "name": "I Can Fly!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when well-positioned on a straight during the last spurt. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Come What May"
+  ]
+ },
+ {
+  "skill_id": "G_Uplift",
+  "name": "Uplift",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when positioned toward the back mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Elated"
+  ]
+ },
+ {
+  "skill_id": "G_Lose-Myself",
+  "name": "Lose Myself",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly surge ahead on a straight. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Moonlit Flash"
+  ]
+ },
+ {
+  "skill_id": "G_Blinding-Magia",
+  "name": "Blinding Magia",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase navigation and moderately surge ahead late-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Lane Legerdemain"
+  ]
+ },
+ {
+  "skill_id": "G_On-My-Honor",
+  "name": "On My Honor",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity during the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "In Body and Mind"
+  ]
+ },
+ {
+  "skill_id": "G_Recipe-for-Victory",
+  "name": "Recipe for Victory",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Surge ahead for a medium duration late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dominator"
+  ]
+ },
+ {
+  "skill_id": "G_Dark-Flash",
+  "name": "Dark Flash",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity on a straight. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Flash Forward"
+  ]
+ },
+ {
+  "skill_id": "G_#CuteChaos♪",
+  "name": "#CuteChaos♪",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly surge ahead and moderately narrow the field of view of runners behind when positioned toward the front late-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dazzling Disorientation"
+  ]
+ },
+ {
+  "skill_id": "G_#GotYouDownBad♪",
+  "name": "#GotYouDownBad♪",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Intimidate runners behind and slightly increase velocity when positioned toward the front early-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Adored by All"
+  ]
+ },
+ {
+  "skill_id": "G_#ThinkOfMe",
+  "name": "#ThinkOfMe",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Intimidate runners behind and slightly increase velocity when positioned toward the front early-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Adored by All"
+  ]
+ },
+ {
+  "skill_id": "G_#BeautifulSprint",
+  "name": "#BeautifulSprint",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view late-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Turbo Sprint"
+  ]
+ },
+ {
+  "skill_id": "G_Unstoppable-Princess",
+  "name": "Unstoppable Princess",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration and moderately increase navigation when the way ahead is blocked during the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "No Stopping Me!"
+  ]
+ },
+ {
+  "skill_id": "G_Raging-Dragon",
+  "name": "Raging Dragon",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly increase acceleration after passing from the outside on the final corner. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Rising Dragon"
+  ]
+ },
+ {
+  "skill_id": "G_Pristine-Foresight",
+  "name": "Pristine Foresight",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance, moderately increase own velocity, and moderately decrease velocity of runners ahead when positioned toward the back upon approaching mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Keen Eye"
+  ]
+ },
+ {
+  "skill_id": "G_Star-of-the-Runway",
+  "name": "Star of the Runway",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view when positioned midpack or further back in the early part of late-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "On Your Left!"
+  ]
+ },
+ {
+  "skill_id": "G_Golden-Formation",
+  "name": "Golden Formation",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Decrease movement of runners ahead and slightly recover endurance when positioned toward the back early-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Battle Formation"
+  ]
+ },
+ {
+  "skill_id": "G_Geared-to-Strike",
+  "name": "Geared to Strike",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned midpack or further back upon approaching mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Lie in Wait"
+  ]
+ },
+ {
+  "skill_id": "G_Bakushin-SPRINT!",
+  "name": "Bakushin SPRINT!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly increase velocity late-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Turbo Sprint"
+  ]
+ },
+ {
+  "skill_id": "G_Bakushin-LEAD!",
+  "name": "Bakushin LEAD!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when leading by a large margin mid-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Staggering Lead"
+  ]
+ },
+ {
+  "skill_id": "G_The-World-Is-My-Oyster",
+  "name": "The World Is My Oyster",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly surge ahead on a straight. (Sprint/Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Shocking Flash"
+  ]
+ },
+ {
+  "skill_id": "G_Pearlescent-Danceoff",
+  "name": "Pearlescent Danceoff",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when trying to pass another runner. (Sprint/Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Big-Sisterly"
+  ]
+ },
+ {
+  "skill_id": "G_Just-Run-Like-Crazy!",
+  "name": "Just Run Like Crazy!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front during the last spurt. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Full Speed!"
+  ]
+ },
+ {
+  "skill_id": "G_Mischevious-Maestro",
+  "name": "Mischevious Maestro",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance on soft and heavy ground, greatly increasing Speed and Power. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Maestro of the Mud"
+  ]
+ },
+ {
+  "skill_id": "G_After-School-Magical-Girl",
+  "name": "After-School Magical Girl",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity on a downhill. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Go-Home Specialist"
+  ]
+ },
+ {
+  "skill_id": "G_Magic-Charm",
+  "name": "Magic Charm",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Unnerve runners in focus and slightly surge ahead when positioned 2nd or later late-race. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Petrifying Gaze"
+  ]
+ },
+ {
+  "skill_id": "G_Sweet-Trance",
+  "name": "Sweet Trance",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front late-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dazzling Disorientation"
+  ]
+ },
+ {
+  "skill_id": "G_Motherly-Maestro",
+  "name": "Motherly Maestro",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance with flawless cornering.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Swinging Maestro"
+  ]
+ },
+ {
+  "skill_id": "G_Expert-Caretaker",
+  "name": "Expert Caretaker",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance on a corner.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Professor of Curvature"
+  ]
+ },
+ {
+  "skill_id": "G_Mummy's-Sweet-Whispers",
+  "name": "Mummy's Sweet Whispers",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Reduce the endurance of runners ahead and slightly recover own endurance when the way ahead is jammed mid-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Mystifying Murmur"
+  ]
+ },
+ {
+  "skill_id": "G_Umadol★Onstage!",
+  "name": "Umadol★Onstage!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase navigation for a medium duration early-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Center Stage"
+  ]
+ },
+ {
+  "skill_id": "G_Umadol-♪-Chart-Topper!",
+  "name": "Umadol ♪ Chart Topper!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when engaging in a challenge mid-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Trending in the Charts!"
+  ]
+ },
+ {
+  "skill_id": "G_Rising-to-Umadol-Stardom!",
+  "name": "Rising to Umadol Stardom!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance when engaging in a challenge mid-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Trending in the Charts!"
+  ]
+ },
+ {
+  "skill_id": "G_Always-Center-Stage!",
+  "name": "Always Center Stage!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration when positioned toward the front late-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Be the Center!"
+  ]
+ },
+ {
+  "skill_id": "G_Halfway-to-Heroism",
+  "name": "Halfway to Heroism",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance when positioned toward the front mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Race Planner"
+  ]
+ },
+ {
+  "skill_id": "G_Shining-Sword",
+  "name": "Shining Sword",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity on a corner. (Medium/Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Refraction Arc"
+  ]
+ },
+ {
+  "skill_id": "G_Lezzgo!",
+  "name": "Lezzgo!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly recover endurance in the early part of late-race. (Pace/Late)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "On Your Left!"
+  ]
+ },
+ {
+  "skill_id": "G_Trendsetter",
+  "name": "Trendsetter",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity mid-race. (Pace/Late)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Race Planner"
+  ]
+ },
+ {
+  "skill_id": "G_It's-All-or-Nothing",
+  "name": "It's All or Nothing",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Massively increase velocity in the second half of the race, but also massively increase fatigue sometimes.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Nothing Ventured"
+  ]
+ },
+ {
+  "skill_id": "G_Takin'-Each-Gamble",
+  "name": "Takin' Each Gamble",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Occasionally tap into untold inner strength, massively increasing Speed, Power, and Guts. More likely to activate when skill user is unfavored.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Risk-Maker"
+  ]
+ },
+ {
+  "skill_id": "G_Cutting-Edge-Senses",
+  "name": "Cutting-Edge Senses",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned around the very back mid-race. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Sleeping Lion"
+  ]
+ },
+ {
+  "skill_id": "G_Heart-of-a-Hunter",
+  "name": "Heart of a Hunter",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view on a straight during the last spurt. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Encroaching Shadow"
+  ]
+ },
+ {
+  "skill_id": "G_I'll-Show-You!",
+  "name": "I'll Show You!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and navigation for a medium duration when positioned around the very back mid-race. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Breakin' Ahead"
+  ]
+ },
+ {
+  "skill_id": "G_Bolt-from-the-Brink",
+  "name": "Bolt from the Brink",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration for a medium duration when positioned midpack or further back in the early part of late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "From the Brink"
+  ]
+ },
+ {
+  "skill_id": "G_Petals-in-the-Breeze",
+  "name": "Petals in the Breeze",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly recover endurance on a straight.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Beeline Burst"
+  ]
+ },
+ {
+  "skill_id": "G_Blooming-Resolve",
+  "name": "Blooming Resolve",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration on a downhill. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Determined Descent"
+  ]
+ },
+ {
+  "skill_id": "G_I'll-Keep-Trying!",
+  "name": "I'll Keep Trying!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase navigation and greatly recover endurance when the way ahead is jammed early or mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Iron Will"
+  ]
+ },
+ {
+  "skill_id": "G_I-Won't-Lose!",
+  "name": "I Won't Lose!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when passed mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Indomitable"
+  ]
+ },
+ {
+  "skill_id": "G_Look,-Look!",
+  "name": "Look, Look!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase navigation and slightly increase velocity early-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Center Stage"
+  ]
+ },
+ {
+  "skill_id": "G_I'll-Do-My-Very-Best!",
+  "name": "I'll Do My Very Best!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Moderately increase acceleration and slightly increase velocity for a medium duration when trying to pass another runner. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Hard Worker"
+  ]
+ },
+ {
+  "skill_id": "G_Peak-Discipline",
+  "name": "Peak Discipline",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly increase acceleration after passing from the outside on the final corner. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Rising Dragon"
+  ]
+ },
+ {
+  "skill_id": "G_Ready-for-a-Red-Hot-Tech!",
+  "name": "Ready for a Red-Hot Tech!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly increase acceleration when positioned toward the back on the final corner. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Full of Vigor"
+  ]
+ },
+ {
+  "skill_id": "G_Lucky-Sign!",
+  "name": "Lucky Sign!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration late-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Illusionist"
+  ]
+ },
+ {
+  "skill_id": "G_Lucky-Number-Seven",
+  "name": "Lucky Number Seven",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Great things may happen when in bracket 7.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Super Lucky Seven"
+  ]
+ },
+ {
+  "skill_id": "G_Crazy-Extra-Mega-Lucky!",
+  "name": "Crazy Extra Mega Lucky!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and very slightly increase acceleration for a medium duration after passing another runner late-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Overwhelming Pressure"
+  ]
+ },
+ {
+  "skill_id": "G_Bring-On-the-Luck!",
+  "name": "Bring On the Luck!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when near the inner rail on the final corner. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Innate Experience"
+  ]
+ },
+ {
+  "skill_id": "G_Soaring-Steps",
+  "name": "Soaring Steps",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly surge ahead when positioned toward the back on a third corner just before the final corner. (Medium/Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Beautiful Form"
+  ]
+ },
+ {
+  "skill_id": "G_Spring-from-the-Earth",
+  "name": "Spring from the Earth",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly widen field of view on a straight during the last spurt. (End Closer)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Encroaching Shadow"
+  ]
+ },
+ {
+  "skill_id": "G_Right-on-the-Dot",
+  "name": "Right on the Dot",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front on the final corner. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Speed Star"
+  ]
+ },
+ {
+  "skill_id": "G_I-I'm-Doing-My-Best!",
+  "name": "I-I'm Doing My Best!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when passed mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Indomitable"
+  ]
+ },
+ {
+  "skill_id": "G_For-My-Rival!",
+  "name": "For My Rival!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly recover endurance when positioned toward the front in the early part of late-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Neck and Neck"
+  ]
+ },
+ {
+  "skill_id": "G_Soul-Guide",
+  "name": "Soul Guide",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity on a corner.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Swinging Maestro"
+  ]
+ },
+ {
+  "skill_id": "G_Cold-Look",
+  "name": "Cold Look",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Reduce the endurance of runners ahead and slightly surge ahead when positioned toward the back late-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "All-Seeing Eyes"
+  ]
+ },
+ {
+  "skill_id": "G_Queen-of-Yodo",
+  "name": "Queen of Yodo",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance at Kyoto Racecourse, greatly increasing Speed, Stamina, and Wit.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Yodo Invicta"
+  ]
+ },
+ {
+  "skill_id": "G_I-Want-to-Explore-More!",
+  "name": "I Want to Explore More!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and very slightly increase acceleration for a medium duration when positioned midpack in the second half of the race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dauntless"
+  ]
+ },
+ {
+  "skill_id": "G_First-Step-from-the-Brink",
+  "name": "First Step from the Brink",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration for a medium duration when positioned midpack or further back in the early part of late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "From the Brink"
+  ]
+ },
+ {
+  "skill_id": "G_Cynical-Charm",
+  "name": "Cynical Charm",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration for a medium duration when the way ahead is jammed late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Mystifying Murmur"
+  ]
+ },
+ {
+  "skill_id": "G_Be-the-Lead!",
+  "name": "Be the Lead!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration late-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "All-Seeing Eyes"
+  ]
+ },
+ {
+  "skill_id": "G_Just-Gotta-Do-What-I-Can",
+  "name": "Just Gotta Do What I Can",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration late-race. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dominator"
+  ]
+ },
+ {
+  "skill_id": "G_Keep-the-Cheers-Comin'",
+  "name": "Keep the Cheers Comin'",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration, moderately increase navigation, and slightly recover endurance when the way ahead is blocked in the last spurt.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "No Stopping Me!"
+  ]
+ },
+ {
+  "skill_id": "G_Shocking-Sweep",
+  "name": "Shocking Sweep",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and very slightly increase acceleration for a medium duration when positioned toward the back late-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Blinding Flash"
+  ]
+ },
+ {
+  "skill_id": "G_Kingly-View",
+  "name": "Kingly View",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Widen field of view and slightly increase velocity mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "The Bigger Picture"
+  ]
+ },
+ {
+  "skill_id": "G_Ascend-Glory",
+  "name": "Ascend Glory",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration after passing from the outside on the final corner. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Rising Dragon"
+  ]
+ },
+ {
+  "skill_id": "G_Sakura-Blossoms-in-the-Breeze",
+  "name": "Sakura Blossoms in the Breeze",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance in spring, greatly increasing Speed and Power.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Spring Spectacle"
+  ]
+ },
+ {
+  "skill_id": "G_Goin'-My-Way!",
+  "name": "Goin' My Way!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when surrounded mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Unruffled"
+  ]
+ },
+ {
+  "skill_id": "G_Ei,-Ei,-Mun!",
+  "name": "Ei, Ei, Mun!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity, very slightly increase acceleration, and slightly recover endurance after passing another runner late-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Overwhelming Pressure"
+  ]
+ },
+ {
+  "skill_id": "G_WILD,-Amirite?",
+  "name": "WILD, Amirite?",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when another runner is right behind the skill user for a long time.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "See Ya Later!"
+  ]
+ },
+ {
+  "skill_id": "G_Breakaway-on-Lock",
+  "name": "Breakaway on Lock",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when leading by a fair margin mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Vanguard Spirit"
+  ]
+ },
+ {
+  "skill_id": "G_LOL-I'm-on-FIRE!",
+  "name": "LOL I'm on FIRE!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Changing Gears"
+  ]
+ },
+ {
+  "skill_id": "G_DW-I'm-on-It!",
+  "name": "DW I'm on It!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front upon approaching late-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Reckless Charge"
+  ]
+ },
+ {
+  "skill_id": "G_10000000%-OUTPUT!",
+  "name": "10000000% OUTPUT!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly expend endurance to massively increase velocity in the early part of mid-race. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Givin' It 1000%"
+  ]
+ },
+ {
+  "skill_id": "G_Turbo's-Leadin'-the-Charge!",
+  "name": "Turbo's Leadin' the Charge!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration in the start dash. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Taking the Lead"
+  ]
+ },
+ {
+  "skill_id": "G_Indestructable",
+  "name": "Indestructable",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned midpack or further back upon approaching mid-race. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Lie in Wait"
+  ]
+ },
+ {
+  "skill_id": "G_Rondo-to-the-Right",
+  "name": "Rondo to the Right",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Improve performance on right-handed tracks, greatly increasing Speed and Power.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Right-Handed Demon"
+  ]
+ },
+ {
+  "skill_id": "G_Beyond-My-Station",
+  "name": "Beyond My Station",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Very slightly expend endurance to increase acceleration when positioned midpack or further back in the last spurt. (Late, Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Claw Forward"
+  ]
+ },
+ {
+  "skill_id": "G_The-Dawn-Always-Comes!",
+  "name": "The Dawn Always Comes!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly leech endurance from runners ahead and slightly increase velocity when positioned toward the back mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Stamina Siphon"
+  ]
+ },
+ {
+  "skill_id": "G_Get-the-Festival-Going!",
+  "name": "Get the Festival Going!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration in the start dash. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Taking the Lead"
+  ]
+ },
+ {
+  "skill_id": "G_Bright-Blast",
+  "name": "Bright Blast",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity on a straight. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Blast Forward"
+  ]
+ },
+ {
+  "skill_id": "G_Leap-Ahead-to-the-Future",
+  "name": "Leap Ahead to the Future",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front mid-race. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Escape Artist"
+  ]
+ },
+ {
+  "skill_id": "G_Introducing-the-Victor!",
+  "name": "Introducing the Victor!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase acceleration in the start dash. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Taking the Lead"
+  ]
+ },
+ {
+  "skill_id": "G_Good-Year-for-Sakura!",
+  "name": "Good Year for Sakura!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front on the final corner. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Speed Star"
+  ]
+ },
+ {
+  "skill_id": "G_The-Sakura-Bloom-Regally-Today",
+  "name": "The Sakura Bloom Regally Today",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase performance in spring, greatly increasing Speed and Power.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Spring Spectacle"
+  ]
+ },
+ {
+  "skill_id": "G_Eternal-Light",
+  "name": "Eternal Light",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Race Planner"
+  ]
+ },
+ {
+  "skill_id": "G_Give-This-Moment-Everything",
+  "name": "Give This Moment Everything",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when well-positioned on a straight in the last spurt. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Come What May"
+  ]
+ },
+ {
+  "skill_id": "G_Growing-Flame",
+  "name": "Growing Flame",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration after passing another runner mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "It's On!"
+  ]
+ },
+ {
+  "skill_id": "G_Yaeno's-Fighting-Spirit",
+  "name": "Yaeno's Fighting Spirit",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity and very slightly increase acceleration when pressured on the final corner or later. (Medium)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Unyielding"
+  ]
+ },
+ {
+  "skill_id": "G_Ladylike-Resolve",
+  "name": "Ladylike Resolve",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly recover endurance when passed mid-race.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Indomitable"
+  ]
+ },
+ {
+  "skill_id": "G_Immovable-as-a-Mountain",
+  "name": "Immovable as a Mountain",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Slightly decrease velocity and massively recover endurance when positioned midpack in the early part of mid-race. (Long)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Of Calm Mind"
+  ]
+ },
+ {
+  "skill_id": "G_Shearing-Gust",
+  "name": "Shearing Gust",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned toward the front mid-race. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Changing Gears"
+  ]
+ },
+ {
+  "skill_id": "G_As-Nature-Wills",
+  "name": "As Nature Wills",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when positioned 2nd or later within 2 lengths of the lead just before late-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Ambitious Breeze"
+  ]
+ },
+ {
+  "skill_id": "G_Ever-Graceful",
+  "name": "Ever Graceful",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "When positioned midpack or further back on the final corner, slightly decrease the velocity of 3 runners ahead and 3 behind. Greatly increase own velocity. (Late Surger)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Vying for the Throne"
+  ]
+ },
+ {
+  "skill_id": "G_Always-the-Most-Brilliant",
+  "name": "Always the Most Brilliant",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration and slightly intimidate runners ahead when trying to pass from toward the back late-race. (Sprint/Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Lightning Surge"
+  ]
+ },
+ {
+  "skill_id": "G_Raise-the-Pitch",
+  "name": "Raise the Pitch",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase acceleration for a medium duration in the start dash. (Front Runner)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Taking the Lead"
+  ]
+ },
+ {
+  "skill_id": "G_Leave-a-Footprint-in-Your-Memory",
+  "name": "Leave a Footprint in Your Memory",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity and slightly increase acceleration when positioned toward the front upon approaching late-race. (Sprint)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "In High Spirits"
+  ]
+ },
+ {
+  "skill_id": "G_Lucky-Rickey!",
+  "name": "Lucky Rickey!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when positioned toward the front upon approaching late-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Chance of Victory"
+  ]
+ },
+ {
+  "skill_id": "G_Longmai-Pulse",
+  "name": "Longmai Pulse",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase Speed when the Power attribute exceeds a certain amount. If Power greatly exceeds that amount, increase Speed massively instead.",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Strong Steps"
+  ]
+ },
+ {
+  "skill_id": "G_Thinkin'-About-Tomakomai-Food",
+  "name": "Thinkin' About Tomakomai Food",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Recover endurance and slightly increase velocity when positioned toward the front upon approaching mid-race. (Pace Chaser)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Calm and Collected"
+  ]
+ },
+ {
+  "skill_id": "G_Be-a-Good-Ambassador!",
+  "name": "Be a Good Ambassador!",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Greatly increase velocity when engaging in a challenge mid-race. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Trending in the Charts!"
+  ]
+ },
+ {
+  "skill_id": "G_A-Dose-of-Ambition",
+  "name": "A Dose of Ambition",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when trying to pass another runner. (Mile)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Big-Sisterly"
+  ]
+ },
+ {
+  "skill_id": "G_Divine-on-the-Dirt",
+  "name": "Divine on the Dirt",
+  "tier": "A",
+  "skill_type": "Others",
+  "prerequisite_of": [],
+  "prerequisites": [],
+  "description": "Increase velocity for a medium duration when following directly behind another runner. (Dirt)",
+  "purchase_option": "Evolution",
+  "rarity": "Evolved",
+  "evolves_from": [
+   "Dancer in the Dirt"
+  ]
  }
 ]

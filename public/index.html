@@ -497,6 +497,14 @@ class TagBox {
   get() { return this.values.slice(); }
   add(name) {
     name = (name || "").trim();
+    // An evolution skill cannot be bought: it is what a gold skill becomes
+    // once its conditions are met. In a priority tier it would just never
+    // match, so the gold skill it comes from goes in instead.
+    const base = this.el.id !== "blacklist" && EVOLVES_FROM.get(name);
+    if (base) {
+      note(`${name} is an evolution of ${base}, which can be bought - added ${base} instead`);
+      name = base;
+    }
     if (name && !this.values.includes(name)) this.values.push(name);
     this.input.value = "";
     this.render();
@@ -507,6 +515,8 @@ class TagBox {
       const chip = document.createElement("span");
       chip.className = "chip";
       chip.append(name);
+      const evolutions = EVOLVES_TO.get(name);
+      if (evolutions) chip.title = "Can evolve into " + evolutions.join(", ");
       const x = document.createElement("button");
       x.type = "button";
       x.textContent = "×";
@@ -519,15 +529,29 @@ class TagBox {
 }
 
 let SKILL_NAMES = new Set();
+const EVOLVES_FROM = new Map();   // evolution skill -> the gold skill it comes from
+const EVOLVES_TO = new Map();     // gold skill -> the evolutions it can become
 
 async function loadSkillNames() {
   try {
     const data = await api("/api/skills").then((r) => r.json());
     const names = (Array.isArray(data) ? data : []).map((s) => s && s.name).filter(Boolean);
     SKILL_NAMES = new Set(names);
+    EVOLVES_FROM.clear();
+    EVOLVES_TO.clear();
+    for (const s of Array.isArray(data) ? data : []) {
+      const base = s && s.name && (s.evolves_from || [])[0];
+      if (!base) continue;
+      EVOLVES_FROM.set(s.name, base);
+      EVOLVES_TO.set(base, [...(EVOLVES_TO.get(base) || []), s.name]);
+    }
     $("skill-names").replaceChildren(...names.map((n) => {
       const o = document.createElement("option");
       o.value = n;
+      // Shown beside the name in the suggestions, so an evolution is told
+      // apart from a skill that can be bought before it is picked.
+      if (EVOLVES_FROM.has(n)) o.label = "Evolution of " + EVOLVES_FROM.get(n);
+      else if (EVOLVES_TO.has(n)) o.label = "Evolves into " + EVOLVES_TO.get(n).join(" / ");
       return o;
     }));
   } catch (e) {

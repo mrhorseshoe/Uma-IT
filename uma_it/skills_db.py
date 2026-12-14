@@ -54,12 +54,16 @@ CONFIG_PATH = os.path.join('userdata', 'skills_db_source.json')
 CAT_SKILL_NAME = 47
 CAT_SKILL_DESC = 48
 
-# Tried in order when the user has not chosen a location yet. The game keeps
-# its database under LocalLow regardless of where the client itself installs,
-# so this is usually enough and the picker never has to appear.
+# Tried in order when the user has not chosen a location yet. Usually the game
+# keeps its database under LocalLow, but not always: on a second PC's Steam
+# install (14 Dec 2026) it sat beside the game instead, under the install's
+# Persistent folder, with LocalLow holding only the logs. Both are tried, so
+# the picker only appears for a Steam library somewhere else.
 DEFAULT_CANDIDATES = (
     os.path.expandvars(r"%USERPROFILE%\AppData\LocalLow\Cygames\Umamusume\master\master.mdb"),
     os.path.expandvars(r"%USERPROFILE%\AppData\LocalLow\Cygames\umamusume\master\master.mdb"),
+    os.path.expandvars(r"%ProgramFiles(x86)%\Steam\steamapps\common\UmamusumePrettyDerby"
+                       r"\UmamusumePrettyDerby_Data\Persistent\master\master.mdb"),
 )
 
 # How deep to look under a folder the user picked. They are asked for the
@@ -254,26 +258,71 @@ def resolve(hint: str = '') -> str:
     return ''
 
 
+# skill_data.rarity for an evolution skill. Measured 14 Dec 2026: 238 of them,
+# one per row of skill_upgrade_description - two per trainee, unlocked at
+# awakening levels 3 and 5.
+RARITY_EVOLVED = 6
+
+# Which gold skill each evolution upgrades. The game never names it: the
+# upgrade table gives the trainee and the awakening level, and the skill that
+# evolves is the gold one that trainee unlocks at that same level - Gourmand at
+# level 3 becomes Gluttonous Ruler. All 238 resolve to exactly one gold skill
+# this way. 55 gold skills evolve into different things on different trainees.
+_EVOLUTION_BASES = (
+    'SELECT u.skill_id, a.skill_id '
+    'FROM skill_upgrade_description u '
+    'JOIN card_data c ON c.id = u.card_id '
+    'JOIN available_skill_set a ON a.available_skill_set_id = c.available_skill_set_id '
+    '  AND a.need_rank = u.rank '
+    'JOIN skill_data b ON b.id = a.skill_id AND b.rarity = 2')
+
+
+def _evolution_bases(con) -> dict:
+    """Evolution skill id -> the id of the gold skill it evolves from.
+
+    Empty on a database from before evolutions, which has no upgrade table.
+    """
+    try:
+        return dict(con.execute(_EVOLUTION_BASES).fetchall())
+    except sqlite3.Error:
+        return {}
+
+
 def read_game_skills(mdb_path: str) -> list:
-    """Every skill the game knows, as records shaped like the list's own."""
+    """Every skill the game knows, as records shaped like the list's own.
+
+    Evolution skills come out marked as such - `rarity` 'Evolved',
+    `purchase_option` 'Evolution' and `evolves_from` naming the gold skill -
+    because they cannot be bought. The game keeps them out of the career skill
+    shop (`disable_singlemode`) and turns the gold skill into one when its
+    conditions are met, so the way to get one is to buy the gold skill. They
+    stay in the list so an OCR'd evolution name matches itself rather than
+    the nearest skill that can be bought.
+    """
     con = sqlite3.connect(f"file:{mdb_path}?mode=ro", uri=True)
     try:
         rows = con.execute(
-            'SELECT n.text, d.text, s.rarity '
+            'SELECT s.id, n.text, d.text, s.rarity '
             'FROM skill_data s '
             'JOIN text_data n ON n.category=? AND n."index"=s.id '
             'LEFT JOIN text_data d ON d.category=? AND d."index"=s.id',
             (CAT_SKILL_NAME, CAT_SKILL_DESC)).fetchall()
+        bases = _evolution_bases(con)
     finally:
         con.close()
 
+    names = {sid: (name or '').strip() for sid, name, _d, _r in rows}
     out, seen = [], set()
-    for name, desc, rarity in rows:
+    # Evolutions last, so a name shared with a skill that can be bought keeps
+    # the buyable record: 'Glittering Star' is both (14 Dec 2026), and an
+    # 'Evolution' record would have the dashboard swap it for a gold skill.
+    for sid, name, desc, rarity in sorted(rows, key=lambda r: r[3] == RARITY_EVOLVED):
         name = (name or '').strip()
         if not name or name in seen:
             continue
         seen.add(name)
-        out.append({
+        evolved = rarity == RARITY_EVOLVED
+        record = {
             'skill_id': 'G_' + name.replace(' ', '-'),
             'name': name,
             'tier': 'A',
@@ -281,10 +330,15 @@ def read_game_skills(mdb_path: str) -> list:
             'prerequisite_of': [],
             'prerequisites': [],
             'description': (desc or '').strip(),
-            'purchase_option': 'Direct',
+            'purchase_option': 'Evolution' if evolved else 'Direct',
             # skill_data.rarity is an integer; 1 is the ordinary kind.
-            'rarity': 'Normal' if rarity in (None, 1) else 'Rare',
-        })
+            'rarity': ('Evolved' if evolved else
+                       'Normal' if rarity in (None, 1) else 'Rare'),
+        }
+        if evolved:
+            base = names.get(bases.get(sid), '')
+            record['evolves_from'] = [base] if base else []
+        out.append(record)
     return out
 
 

@@ -55,6 +55,11 @@
   "max_stars": 3
  },
  {
+  "name": "A Warm Cup for You",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "All Charged! It's Go Time!",
   "kind": "green",
   "max_stars": 3
@@ -115,6 +120,11 @@
   "max_stars": 3
  },
  {
+  "name": "Bring on the Banquet!",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "Budding Blossom",
   "kind": "green",
   "max_stars": 3
@@ -150,6 +160,11 @@
   "max_stars": 3
  },
  {
+  "name": "Ding Dong, Boo!",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "Dreams Donned with Pride!",
   "kind": "green",
   "max_stars": 3
@@ -161,6 +176,11 @@
  },
  {
   "name": "Eternal Moments",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Ever Supreme",
   "kind": "green",
   "max_stars": 3
  },
@@ -180,12 +200,27 @@
   "max_stars": 3
  },
  {
+  "name": "Firelight",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "Flashy☆Landing",
   "kind": "green",
   "max_stars": 3
  },
  {
   "name": "Flowery☆Maneuver",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Free from the Ashes",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Fresh☆Parlor",
   "kind": "green",
   "max_stars": 3
  },
@@ -220,6 +255,11 @@
   "max_stars": 3
  },
  {
+  "name": "Hands in the Air Like Ya Don't Care!",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "Hephaestus",
   "kind": "green",
   "max_stars": 3
@@ -236,6 +276,11 @@
  },
  {
   "name": "I'm Possible!",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Into High Gear!",
   "kind": "green",
   "max_stars": 3
  },
@@ -260,12 +305,22 @@
   "max_stars": 3
  },
  {
+  "name": "Laugh at the Odds",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "Legacy of the Strong",
   "kind": "green",
   "max_stars": 3
  },
  {
   "name": "Let's Pump Some Iron!",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Lightning Flare",
   "kind": "green",
   "max_stars": 3
  },
@@ -290,12 +345,22 @@
   "max_stars": 3
  },
  {
+  "name": "Lyrical Journey",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "Moving Past, and Beyond",
   "kind": "green",
   "max_stars": 3
  },
  {
   "name": "Nemesis",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Never Say Never",
   "kind": "green",
   "max_stars": 3
  },
@@ -350,6 +415,21 @@
   "max_stars": 3
  },
  {
+  "name": "Queen's Lumination",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Rain Cloud Bolt",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Raise My Soul's Blade!",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
   "name": "Ravissant",
   "kind": "green",
   "max_stars": 3
@@ -376,6 +456,11 @@
  },
  {
   "name": "Shadow Break",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Shine On, Tomakomai! ☆",
   "kind": "green",
   "max_stars": 3
  },
@@ -466,6 +551,11 @@
  },
  {
   "name": "Triumphant Pulse",
+  "kind": "green",
+  "max_stars": 3
+ },
+ {
+  "name": "Turbo BLAST!",
   "kind": "green",
   "max_stars": 3
  },
@@ -755,6 +845,11 @@
   "max_stars": 3
  },
  {
+  "name": "Grandmasters",
+  "kind": "scenario",
+  "max_stars": 3
+ },
+ {
   "name": "Our Grand Concert",
   "kind": "scenario",
   "max_stars": 3
@@ -815,6 +910,11 @@
   "max_stars": 3
  },
  {
+  "name": "Break the Mold",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
   "name": "Breakin' Out",
   "kind": "skill",
   "max_stars": 3
@@ -870,6 +970,11 @@
   "max_stars": 3
  },
  {
+  "name": "Creeping Pressure",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
   "name": "Deep Breaths",
   "kind": "skill",
   "max_stars": 3
@@ -911,6 +1016,11 @@
  },
  {
   "name": "Early Start",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
+  "name": "Earth's Blessing",
   "kind": "skill",
   "max_stars": 3
  },
@@ -1100,6 +1210,11 @@
   "max_stars": 3
  },
  {
+  "name": "Graceful Gait",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
   "name": "Groundwork",
   "kind": "skill",
   "max_stars": 3
@@ -1141,6 +1256,11 @@
  },
  {
   "name": "Hesitant Pace Chasers",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
+  "name": "High Speed",
   "kind": "skill",
   "max_stars": 3
  },
@@ -1630,6 +1750,11 @@
   "max_stars": 3
  },
  {
+  "name": "Risk-Taker",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
   "name": "Risky Business",
   "kind": "skill",
   "max_stars": 3
@@ -1650,6 +1775,11 @@
   "max_stars": 3
  },
  {
+  "name": "Sea's Blessing",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
   "name": "Second Wind",
   "kind": "skill",
   "max_stars": 3
@@ -1661,6 +1791,11 @@
  },
  {
   "name": "Sharp Gaze",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
+  "name": "Sharp Steps",
   "kind": "skill",
   "max_stars": 3
  },
@@ -1826,6 +1961,11 @@
  },
  {
   "name": "Summer Runner ○",
+  "kind": "skill",
+  "max_stars": 3
+ },
+ {
+  "name": "Sun's Blessing",
   "kind": "skill",
   "max_stars": 3
  },

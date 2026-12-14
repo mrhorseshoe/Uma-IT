@@ -1,8 +1,8 @@
 {
- "game_version": "1.35.0",
- "master_mdb_date": "2026-09-03",
- "skills": 521,
- "updated": "2026-09-11",
- "action": "pruned",
- "sparks": 389
+ "game_version": "1.36.00",
+ "master_mdb_date": "2026-12-14",
+ "skills": 801,
+ "updated": "2026-12-14",
+ "action": "synced",
+ "sparks": 417
 }
